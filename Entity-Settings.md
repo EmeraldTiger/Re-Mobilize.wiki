@@ -1,0 +1,53 @@
+Each of the three mechanics can be tweaked in various ways, from how they sound to how they operate. We recommend keeping these settings at their defaults unless you have a good reason to change them, as the player will be expecting their normal functionality when they see them in most cases.
+
+# trigger_trampoline
+## elasticity
+How much velocity is boosted after a bounce (ignoring gravity); default of 1 is perfectly elastic, values less than 1 will result in lower bounces, and values higher than 1 will provide a higher boost that is not physically possible. Small changes in elasticity greatly effect velocity; values between 0.9 and 1.1 are recommended, and the default of 1 should be used in almost all cases. If greater than 1, you are strongly urged to set maxbounce as well.
+
+## maxbounce
+The maximum vertical velocity that a player can achieve using the trampoline. Use of this is highly recommended if elasticity > 1, as otherwise the player will continue to gain upwards speed indefinitely. Default of 0 means no limit.
+
+## sounds
+Specifies a sound to play when the player bounces on the trampoline. Default is 0.
+
+0. Vibrating metal (default)
+1. Cloth/tapestry
+2. Cartoon
+3. Retro
+4. Wood
+
+## noise
+Specifies a custom sound file to play for the bounce sound. If set, this will override the "sounds" setting.
+
+## noise2
+Specifies a custom sound file to play for the soft landing (no bounce) sound. If set, this will override the "sounds" setting.
+
+# trigger_wiremesh
+## speed
+Speed at which the player travels along the wiremesh; default 300.
+
+## sounds
+Specifies a sound to play as the player traverses the wiremesh. Default is 0.
+
+0. Clanging metal (default)
+1. Vines/plants
+2. Sticky substance
+3. Retro
+4. Wood
+
+## noise
+Specifies a custom sound file to play for the wiremesh climbing sound. If set, this will override the "sounds" setting.
+
+# func_hook
+## speed
+Speed at which the lighthook pulls the player (not the hook itself, which is infinitely fast); default 500.
+
+## targetname
+By default, lightpanels are enabled and ready-to-use on map startup. If a targetname is specified, the lightpanel will be disabled on map start, and must be activated by an external trigger.
+
+## style
+Determines the color of the lighthook beam. Default is 0.
+
+0. Yellow (default)
+1. Blue
+2. Orange
