@@ -15,6 +15,7 @@ Specifies a sound to play when the player bounces on the trampoline. Default is 
 2. Cartoon
 3. Retro
 4. Wood
+5. Flesh
 
 ## noise
 Specifies a custom sound file to play for the bounce sound. If set, this will override the "sounds" setting.
