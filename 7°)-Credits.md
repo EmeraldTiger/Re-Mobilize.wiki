@@ -10,12 +10,16 @@
 
 **Grue**, **dumptruck_ds** and **flecked** for additional support prior to the first development release.
 
+**Eber150** for providing sound files for the medieval/runic lighthook.
+
 Various sounds from freesounds.org, from the following people:
 
 * belanhud
 * damianminnie
+* DrMaysta
 * duckduckypony
 * EVRetro
+* firestorm185
 * florianreichelt
 * Imbumbec
 * knova
@@ -31,16 +35,21 @@ All other testers:
 
 * alexUnder
 * BloodShot
+* cityy
 * Dooplon
 * DragonsForLunch
-* Eber150
 * Heresy
 * iYago
+* Mazu
 * MittensForKittens
+* nickster
 * omni
 * plaw
 * riktoi
 * Smilecythe
 * spootnik
+* themuffinman
+* Tonhera_
+* wiedo
 
 If your name has been missed, please let me know. Thank you.
