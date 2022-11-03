@@ -36,8 +36,8 @@ Specifies a sound to play as the player traverses the wiremesh. Default is 0.
 3. Retro
 4. Wood
 
-## noise
-Specifies a custom sound file to play for the wiremesh climbing sound. If set, this will override the "sounds" setting.
+## noise, noise2, noise3, noise4
+Specifies custom sound files to play for the wiremesh climbing sounds. If any of these are set, this will override the "sounds" setting. If more than one of these are set, the various sounds will be played at random.
 
 # func_hook
 ## speed
