@@ -52,3 +52,27 @@ Determines the color of the lighthook beam. Default is 0.
 0. Yellow (default)
 1. Blue
 2. Orange
+
+## sounds
+Specifies a preset collection of sounds for attaching to, detaching from, using, enabling, and disabling lightpanels.
+
+0. Electric (default)
+1. Magical
+
+## noise
+Specifies a custom sound file to play for when the player attaches onto the lightpanel.
+
+## noise2
+Specifies a custom sound file to play for while the player is currently using the lightpanel.
+
+## noise3
+Specifies a custom sound file to play for when the player detaches from the lightpanel.
+
+## noise4
+Specifies a custom sound file to play for when the player enables the lightpanel.
+
+## noise5
+Specifies a custom sound file to play for when the player disables the lightpanel.
+
+## mdl
+Specifies a custom model for the tracer. For best results, the custom model should be extremely thin, with the part of the mesh facing the player oriented towards the X-axis.
