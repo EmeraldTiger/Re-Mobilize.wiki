@@ -11,11 +11,9 @@ Last but not least, the trampoline is the only one of the three mechanics that m
 
 [![Re:Mobilize: Monsters and trampoline interaction test](https://img.youtube.com/vi/8uW6Rjdpx2I/0.jpg)](https://www.youtube.com/watch?v=8uW6Rjdpx2I)
 
-Likewise, grenades and rockets will also be affected by trampolines:
+Likewise, grenades will also be affected by trampolines:
 
 [![Re:Mobilize: Grenade and trampoline interaction test](https://img.youtube.com/vi/C0ouJ4zFpCE/0.jpg)](https://www.youtube.com/watch?v=C0ouJ4zFpCE)
-
-[![Re:Mobilize: Rocket and trampoline interaction test](https://img.youtube.com/vi/d1JzIavlvxo/0.jpg)](https://www.youtube.com/watch?v=d1JzIavlvxo)
 
 # Wiremeshes
 
