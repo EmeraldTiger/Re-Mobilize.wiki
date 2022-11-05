@@ -21,7 +21,7 @@ A new **state** property tracks the opening state of the door:
 This allows to trigger events when the secret door is in a certain state thanks to trigger_filter.
 
 # trigger_filter improvements
-The progs_dump 3.0 implementation was susceptible to give false positives and trigger its target unduly in corner cases. It was fixed.
+The progs_dump 3.0 implementation was susceptible to give false positives and trigger its targets unduly in corner cases. It was fixed.
 
 trigger_filter can now check the player's ammo_shells, ammo_nails, ammo_rockets and ammo_cells fields to figure out their inventory of each ammo type and trigger refill or whatever if needed.
 
