@@ -49,6 +49,22 @@ So in order to get every target the same chance of being chosen, give them no .i
 
 Example: 3 targets of impulse respectively 3, 2 and 1 --> Total cumulated impulse is 6 so the 1st target will have half chances to be chosen, the 2nd 1/3 chances and the third 1/6 chances.
 
+# trigger_take_weapon improvements
+The vanilla behavior of this trigger in progs_dump 3.0 is described as such:
+_Remove shotgun on touch. Place at info_player_start for an axe only spawn._
+_Make sure and add a weapon_shotgun to your map!_
+
+This is still possible, but you can now also remove one or several weapons of your choice (except for the axe) and/or control the player's ammo inventory.
+
+The new Re:Mobilize behavior takes the precedence over the vanilla behavior if any of spawnflags, ammo_shells, ammo_nails, ammo_rockets or ammo_cells has a value > 0.
+Once the job done, the trigger becomes inactive (it can be reactivated later thanks to target_setstate if needed).
+
+**spawnflags** tells what weapon(s) to take from the player's inventory.
+
+**style** tells what to do with the ammo fields having a value > 0 (values <= 0 are ignored): add/subtract the value relatively to the current inventory value or set the absolute inventory value.
+
+If needed, the ammo values are cut off to always stay in the legal [0..100] range ([0..200] for nails).
+
 # Visited maps
 This feature is intended for collaborative mods featuring a custom start map serving as a central hub from which the player gets access to each of the mod's maps. This very common pattern is a hacky way of reusing the vanilla start map's functioning and it's pretty frequent that it suffers from two flaws:
 1. For awkward hacky technical reasons, the player is artificially forced to grab a rune in the start map.
