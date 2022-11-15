@@ -20,7 +20,7 @@ The STATE_RM_CUSHIONED or STATE_RM_BOUNCING float value is added to the **state*
 
 All the trampoline targets are fired each time in all of those situations, which is a lot. Then comes the leverage of trigger_filter.
 
-The recommended setup consists in having your trampoline target a first trigger_filter reacting to the activator's state property being either STATE_RM_CUSHIONED or STATE_RM_BOUNCING (depending of what you want) and pointing to a second trigger_filter reacting to only a specific classname or health value, if needed, and then only pointing to the final intended target, which is therefore triggered only when the whole set of required conditions is met, and not every time as if the trampoline would target it directly.
+The recommended setup consists in having your trampoline target a first trigger_filter reacting to the activator's state property matching either STATE_RM_CUSHIONED or STATE_RM_BOUNCING (depending of what you want) and pointing to a second trigger_filter reacting to only a specific classname or health value, if needed, and then only pointing to the final intended target, which is therefore triggered only when the whole set of required conditions is met, and not every time as if the trampoline would target it directly.
 
 # Creating Wiremeshes
 
