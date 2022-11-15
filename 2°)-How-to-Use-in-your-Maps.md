@@ -8,6 +8,20 @@ NOTE: The following screenshots were taken in TrenchBroom, but will apply just a
 
 The trampoline is composed of two parts: a trigger brush called trigger_trampoline, and a func_wall using any texture prefixed with {lattice from the rm_mechanics wad; the trigger brush provides the actual functionality, while the func_wall is for visual presentation. Use brushes with skip on all sides except the top which uses the {lattice-prefixed texture, and turn it into a func_wall brush to enable transparency. Afterwards, create trigger_trampoline brushes that encompass the floorspace of the func_wall you just created, but which extend out about 32 units from the top surface of the func_wall. The additional height here may cause the trigger_trampoline brush to be slightly taller than the floor around it. This is necessary as due to the way movement calculations are done in Quake, it is possible for a trampoline not to launch the player if the brush is too thin. 32 units above the actual trampoline surface is enough to prevent this bug from happening, while also still appearing correct - if the brush is too tall then the player will clearly appear to be bouncing in mid-air, but at a moderately short height, this will not be noticeable. You may also want to make the outer perimeter of the trigger_trampoline brush not entirely cover the func_wall, but leave a 16-unit clearance on all sides, as if it is all the way out then players might end up bouncing on the very edges next to the trampoline, rather than the trampoline itself.
 
+## Events support
+It is possible to give a trampoline targets by setting the usual target to target4 and/or killtarget(2) properties.
+All those targets will be fired in 2 occasions:
+* landing softly on the trampoline (cushion effect)
+* bouncing on the trampoline
+
+The first event is referred to as STATE_RM_CUSHIONED and has the float value 2. It happens when the player lands on a trampoline without having the JUMP key pressed.
+The second event is referred to as STATE_RM_BOUNCING and has the float value 4. It happens when the player lands on a trampoline while having the JUMP key pressed, but also when anything bounce-able (which is not the player) lands on the trampoline: a monster, a rocket, a grenade, a monster projectile...
+The STATE_RM_CUSHIONED or STATE_RM_BOUNCING float value is added to the **state** flag property of the entity being cushioned (player only) or bouncing. Note that the player can either be cushioned or bounce, but not both at the same time.
+
+All the trampoline targets are fired each time in all of those situations, which is a lot. Then comes the leverage of trigger_filter.
+
+The recommended setup consists in having your trampoline target a first trigger_filter reacting to the activator's state property being either STATE_RM_CUSHIONED or STATE_RM_BOUNCING (depending of what you want) and pointing to a second trigger_filter reacting to only a specific classname or health value, if needed, and then only pointing to the final intended target, which is therefore triggered only when the whole set of required conditions is met, and not every time as if the trampoline would target it directly.
+
 # Creating Wiremeshes
 
 ![image](https://user-images.githubusercontent.com/72394209/199228702-080a56b7-a8a5-4a66-99d8-2c8016db0b68.png)
