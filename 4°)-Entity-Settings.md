@@ -7,6 +7,12 @@ How much velocity is boosted after a bounce (ignoring gravity); default of 1 is 
 ## maxbounce
 The maximum vertical velocity that a player can achieve using the trampoline. Use of this is highly recommended if elasticity > 1, as otherwise the player will continue to gain upwards speed indefinitely. Default of 0 means no limit.
 
+## noise
+Specifies a custom sound file to play for the bounce sound. If set, this will override the "sounds" setting.
+
+## noise2
+Specifies a custom sound file to play for the soft landing (no bounce) sound. If set, this will override the "sounds" setting.
+
 ## sounds
 Specifies a sound to play when the player bounces on the trampoline. Default is 0.
 
@@ -17,11 +23,9 @@ Specifies a sound to play when the player bounces on the trampoline. Default is 
 4. Wood
 5. Flesh
 
-## noise
-Specifies a custom sound file to play for the bounce sound. If set, this will override the "sounds" setting.
-
-## noise2
-Specifies a custom sound file to play for the soft landing (no bounce) sound. If set, this will override the "sounds" setting.
+## speed
+Specifies which is the minimum absolute vertical speed (integer > 0) required by anything falling down on the trampoline to actually bounce (applies to player, monsters and grenades only). Below this value, the fallee lands normally without bouncing as on any regular floor (but takes no fall damage, if a player).
+Give it the special -1 value to inhibit the bounce behavior. Only the "cushion effect" will then apply (the fact that the player landing on a trampoline never takes fall damage).
 
 # trigger_wiremesh
 ## speed
