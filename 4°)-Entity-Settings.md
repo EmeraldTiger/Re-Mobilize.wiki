@@ -25,6 +25,7 @@ Specifies a sound to play when the player bounces on the trampoline. Default is 
 
 ## speed
 Specifies which is the minimum absolute vertical speed (integer > 0) required by anything falling down on the trampoline to actually bounce (applies to player, monsters and grenades only). Below this value, the fallee lands normally without bouncing as on any regular floor (but takes no fall damage, if a player).
+
 Give it the special -1 value to inhibit the bounce behavior. Only the "cushion effect" will then apply (the fact that the player landing on a trampoline never takes fall damage).
 
 # trigger_wiremesh
