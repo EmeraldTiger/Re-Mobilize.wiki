@@ -15,7 +15,7 @@ All those targets will be fired in 2 occasions:
 * bouncing on the trampoline
 
 The first event is referred to as STATE_RM_CUSHIONED and has the float value 2. It happens when the player lands on a trampoline without having the JUMP key pressed.
-The second event is referred to as STATE_RM_BOUNCING and has the float value 4. It happens when the player lands on a trampoline while having the JUMP key pressed, but also when anything bounce-able (which is not the player) lands on the trampoline: a monster, a rocket, a grenade, a monster projectile...
+The second event is referred to as STATE_RM_BOUNCING and has the float value 4. It happens when the player lands on a trampoline while having the JUMP key pressed, but also when anything bounce-able (which is not the player) lands on the trampoline (a monster or a grenade).
 The STATE_RM_CUSHIONED or STATE_RM_BOUNCING float value is added to the **state** flag property of the entity being cushioned (player only) or bouncing. Note that the player can either be cushioned or bounce, but not both at the same time.
 
 All the trampoline targets are fired each time in all of those situations, which is a lot. Then comes the leverage of trigger_filter.
