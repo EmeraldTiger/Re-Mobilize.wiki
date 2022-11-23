@@ -8,6 +8,9 @@ Skins are the main reason for this addition. The way func_breakable works in pro
 
 Also note that, unlike progs_dump 3.0, no matter if they're custom or standard, the debris models in Re:Mobilize take the alpha value of the func_fall2/func_breakable entity they come from. So a breakable translucent window will have accordingly translucent chunks bouncing away.
 
+# misc_model fix
+progs_dump 3.0 handles misc_model's state through 2 properties (.state and .estate). The way the state checks were performed could lead to behavior inconsistencies.
+
 # Respawnable goodies
 In progs_dump 3.0, goodies can be triggered to spawn on activation only. After that first activation, they either adopt the vanilla Quake behavior or (if .ritem is set to 1) respawn regularly afterwards according to a timer (with a possible respawn count limit).
 
