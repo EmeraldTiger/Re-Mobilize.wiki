@@ -29,8 +29,9 @@ Specifies which is the minimum absolute vertical speed (integer > 0) required by
 Give it the special -1 value to inhibit the bounce behavior. Only the "cushion effect" will then apply (the fact that the player landing on a trampoline never takes fall damage).
 
 # trigger_wiremesh
-## speed
-Speed at which the player travels along the wiremesh; default 300.
+
+## noise, noise2, noise3, noise4
+Specifies custom sound files to play for the wiremesh climbing sounds. If any of these are set, this will override the "sounds" setting. If more than one of these are set, the various sounds will be played at random.
 
 ## sounds
 Specifies a sound to play as the player traverses the wiremesh. Default is 0.
@@ -41,28 +42,12 @@ Specifies a sound to play as the player traverses the wiremesh. Default is 0.
 3. Retro
 4. Wood
 
-## noise, noise2, noise3, noise4
-Specifies custom sound files to play for the wiremesh climbing sounds. If any of these are set, this will override the "sounds" setting. If more than one of these are set, the various sounds will be played at random.
+## speed
+Speed at which the player travels along the wiremesh; default 300.
 
 # func_hook
-## speed
-Speed at which the lighthook pulls the player (not the hook itself, which is infinitely fast); default 500.
-
-## targetname
-By default, lightpanels are enabled and ready-to-use on map startup. If a targetname is specified, the lightpanel will be disabled on map start, and must be activated by an external trigger.
-
-## style
-Determines the color of the lighthook beam. Default is 0.
-
-0. Yellow (default)
-1. Blue
-2. Orange
-
-## sounds
-Specifies a preset collection of sounds for attaching to, detaching from, using, enabling, and disabling lightpanels.
-
-0. Electric (default)
-1. Magical
+## mdl
+Specifies a custom model for the tracer. For best results, the custom model should be extremely thin, with the part of the mesh facing the player oriented towards the X-axis.
 
 ## noise
 Specifies a custom sound file to play for when the player attaches onto the lightpanel.
@@ -79,5 +64,24 @@ Specifies a custom sound file to play for when the player enables the lightpanel
 ## noise5
 Specifies a custom sound file to play for when the player disables the lightpanel.
 
-## mdl
-Specifies a custom model for the tracer. For best results, the custom model should be extremely thin, with the part of the mesh facing the player oriented towards the X-axis.
+## sounds
+Specifies a preset collection of sounds for attaching to, detaching from, using, enabling, and disabling lightpanels.
+
+0. Electric (default)
+1. Magical
+
+## speed
+Speed at which the lighthook pulls the player (not the hook itself, which is infinitely fast); default 500.
+
+## style
+Determines the color of the lighthook beam. Default is 0.
+
+0. Yellow (default)
+1. Blue
+2. Orange
+
+## target
+Point to an info_notnull to make that entity the mandatory origin of the hook ray, no matter where the player was aiming. Visually nicer for not repeating lightpanel textures.
+
+## targetname
+By default, lightpanels are enabled and ready-to-use on map startup. If a targetname is specified, the lightpanel will be disabled on map start, and must be activated by an external trigger.
