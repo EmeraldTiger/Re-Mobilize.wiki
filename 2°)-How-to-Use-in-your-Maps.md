@@ -49,3 +49,24 @@ All the wiremesh targets are fired both upon enter and exit. To filter out what 
 Unlike the other two mechanics, lightpanels are a func_ entity rather than a trigger_ entity; in this case, the func_hook. The func_hook should be textured with a texture starting with +0hook_; do not use any of the other hook textures in the wad. It should be placed in such a way that only one face of the lightpanel is visible, so carve out a space for it and place the brush inside of it. For added effect, place a colored light source next to the lightpanel to make it appear as if it is giving off light, with the color matching the texture chosen. Make sure to also set the "style" key to match the color of the lightpanel as well. The entity is coded to be enabled by default if no targetname is assigned to it, so despite appearing disabled in the editor, it will be displayed with the animated grid texture in-game. If a targetname is assigned to a func_hook, the entity will be disabled in-game until something triggers it; if you do this and are adding a light the light source should start off and be triggered alongside the lightpanel.
 
 You may want to use a custom texture for the lightpanel, and that custom texture might not represent a repeating pattern as the standard textures do, but a representational drawing instead, like a target or eye pattern. If so, it's probably visually better if, no matter where the player aims on the surface, the hook ray always comes from the eye. You can achieve this effect by using func_hook's target property and giving it the targetname value of an info_notnull entity. The ray origin will then come from the info_notnull origin (make sure that this origin is on the texture plane for a natural visual outcome).
+
+## Events support
+It is possible to give a lightpanel targets by setting the target2 to target4 and/or killtarget(2) properties (⚠ Caution: avoid the target property as it's reserved for setting a fixed ray source -see above).
+
+All those targets will be fired in 4 occasions:
+* Player starts aiming at the lightpanel
+* Player stops aiming at the lightpanel
+* Player hooks on the lightpanel
+* Player unhooks from the lightpanel
+
+Each of those events adds a specific value to the player's state property. Those values are respectively STATE_RM_AIMING (32), STATE_RM_UNAIMING (64), STATE_RM_HOOKING (128) and STATE_RM_UNHOOKING (256).
+
+All the lightpanel targets are fired each time any of the events above occurs, which is a lot. Then comes the leverage of trigger_filter.
+
+The recommended setup consists in having your lightpanel target a trigger_filter reacting to the activator's state property to filter the event you're interested in, itself pointing to the final intended target.
+
+## Aim only
+
+It is possible to divert the lightpanel from its primary purpose by setting the "Aim only" spawnflag. With this spawnflag checked, a lightpanel doesn't react anymore to the HOOK key and is not able to take the player anywhere, while keeping its other features: ability to be aimed at by the player, to display a visual tracer (or not, if you set the tracer model to "progs/s_null.spr") and to trigger targets when the player starts or stops aiming at it.
+
+That special settings makes the lightpanel an interesting (and a bit different) variant of progs_dump's trigger_look.
