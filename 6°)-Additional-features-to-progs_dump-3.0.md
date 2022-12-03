@@ -1,6 +1,6 @@
 In addition to the new movement-based mechanics forming the core concept of Re:Mobilize, the mod also embarks a few discreet quality-of-life improvements which were overlooked in progs_dump 3.0 on which this mod is based. They don't fundamentally change the mod's DNA but simply make a few things easier.
 
-# Custom keys HUD inventory
+# Custom keys HUD inventory (work in progress, not available yet)
 In progs_dump 3.0 when the player picked up a custom key, they have no visual indication the key was added to their inventory since custom keys are a progs_dump 3.0 addition for which, by definition, there is no dedicated slot in Quake's vanilla HUD.
 In Re:Mobilize, to keep track of the custom keys they're holding, the player can now see them in the top right part of their screen as a visual reminder.
 
