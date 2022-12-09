@@ -1,6 +1,9 @@
 # Introduction
 Re:Mobilize is a mod by **EmeraldTiger** for id software's classic 1996 FPS game Quake, built on top of dumptruck_ds's excellent progs_dump development kit (version 3.0). In addition to including all of the new features and changes present in progs_dump, Re:Mobilize adds three new movement-based mechanics that unlock new possibilities for both players and mappers. These mechanics are as follows:
 
+# Getting started
+Provided with Re:Mobilize is a .fgd file called remobilize.fgd, which can be loaded by any popular level editing program such as TrenchBroom. These will load the entity definitions for all three of the new mechanics. Also provided is a .wad file called rm_mechanics.wad, which includes the standard textures used by the mechanics. Once these are loaded, you will have the necessary tools to start building maps with these new mechanics.
+
 # Wiremeshes
 
 ![image](https://user-images.githubusercontent.com/72394209/199227950-b75288b1-4b55-4f84-9bc2-555f7e82039a.png)
