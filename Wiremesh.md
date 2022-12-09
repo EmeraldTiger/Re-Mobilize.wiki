@@ -12,6 +12,24 @@ Much like trampolines, wiremeshes come in two parts: the trigger_wiremesh brush,
 
 Due to engine limitations, non-axial wiremeshes - ones made of non-cubic brushes and/or ones rotated at angles that are not multiples of 90 - will not behave as expected; instead, a bounding box will be created to surround the extents of the brush. However, it is still possible to create non-axial wiremeshes (and even curved ones) that function as intended by placing multiple trigger_wiremesh brushes in a staircase pattern approximating the desired angle.
 
+## Entity details: trigger_wiremesh
+Caveat: this entity can be tweaked in various ways, from how it sounds to how it operates. We recommend keeping these settings at their defaults unless you have a good reason to change them, as the player will be expecting their normal functionality when they see them in most cases. For advanced mapping, more tricky topics are detailed at the bottom of this page...
+
+### noise, noise2, noise3, noise4
+Specifies custom sound files to play for the wiremesh climbing sounds. If any of these are set, this will override the "sounds" setting. If more than one of these are set, the various sounds will be played at random.
+
+### sounds
+Specifies a sound to play as the player traverses the wiremesh. Default is 0.
+
+0. Clanging metal (default)
+1. Vines/plants
+2. Sticky substance
+3. Retro
+4. Wood
+
+### speed
+Speed at which the player travels along the wiremesh; default 300.
+
 # Events support
 It is possible to give a wiremesh targets by setting the usual target to target4 and/or killtarget(2) properties.
 All those targets will be fired in 2 occasions:
