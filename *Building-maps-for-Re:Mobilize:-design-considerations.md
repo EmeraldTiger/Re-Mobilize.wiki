@@ -1,4 +1,10 @@
-This section covers the various ways you can use the different mechanics to create interesting situations. This list is not meant to be exhaustive and as time goes on there will surely be new setups discovered by mappers; use your imagination and think outside the box!
+This section covers the various ways you can use the Re:Mobilize mechanics to create interesting situations. This list is not meant to be exhaustive and as time goes on there will surely be new setups discovered by mappers; use your imagination and think outside the box!
+
+To make the most of this page, make sure to read each mechanics' dedicated page first:
+* [Trampolines](https://github.com/EmeraldTiger/Re-Mobilize/wiki/Trampoline)
+* [Wiremeshes](https://github.com/EmeraldTiger/Re-Mobilize/wiki/Wiremesh)
+* [Lightpanels](https://github.com/EmeraldTiger/Re-Mobilize/wiki/Lightpanel)
+
 # Trampolines
 Much of the value of trampolines comes from their reusability. Ideally, you should aim to have a trampoline be usable at least twice in a map from different angles and/or elevations. One approach is to have the player arrive at a trampoline from a lower elevation to cross a gap, then have the player return to the trampoline at a higher point from which they can jump another, higher gap that would not have been possible from the lower point.
 
