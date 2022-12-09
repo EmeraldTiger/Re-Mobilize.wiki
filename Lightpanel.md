@@ -12,6 +12,49 @@ Unlike the other two mechanics, lightpanels are a func_ entity rather than a tri
 
 You may want to use a custom texture for the lightpanel, and that custom texture might not represent a repeating pattern as the standard textures do, but a representational drawing instead, like a target or eye pattern. If so, it's probably visually better if, no matter where the player aims on the surface, the hook ray always comes from the eye. You can achieve this effect by using func_hook's target property and giving it the targetname value of an info_notnull entity. The ray origin will then come from the info_notnull origin (make sure that this origin is on the texture plane for a natural visual outcome).
 
+## Entity details: func_hook
+Caveat: this entity can be tweaked in various ways, from how it sounds to how it operates. We recommend keeping these settings at their defaults unless you have a good reason to change them, as the player will be expecting their normal functionality when they see them in most cases. For advanced mapping, more tricky topics are detailed at the bottom of this page...
+
+### mdl
+Specifies a custom model for the tracer. For best results, the custom model should be extremely thin, with the part of the mesh facing the player oriented towards the X-axis.
+
+### noise
+Specifies a custom sound file to play for when the player attaches onto the lightpanel.
+
+### noise2
+Specifies a custom sound file to play for while the player is currently using the lightpanel.
+
+### noise3
+Specifies a custom sound file to play for when the player detaches from the lightpanel.
+
+### noise4
+Specifies a custom sound file to play for when the player enables the lightpanel.
+
+### noise5
+Specifies a custom sound file to play for when the player disables the lightpanel.
+
+### sounds
+Specifies a preset collection of sounds for attaching to, detaching from, using, enabling, and disabling lightpanels.
+
+0. Electric (default)
+1. Magical
+
+### speed
+Speed at which the lighthook pulls the player (not the hook itself, which is infinitely fast); default 500.
+
+### style
+Determines the color of the lighthook beam. Default is 0.
+
+0. Yellow (default)
+1. Blue
+2. Orange
+
+### target
+Point to an info_notnull to make that entity the mandatory origin of the hook ray, no matter where the player was aiming. Visually nicer for not repeating lightpanel textures.
+
+### targetname
+By default, lightpanels are enabled and ready-to-use on map startup. If a targetname is specified, the lightpanel will be disabled on map start, and must be activated by an external trigger.
+
 # Events support
 It is possible to give a lightpanel targets by setting the target2 to target4 and/or killtarget(2) properties (⚠ Caution: avoid the target property as it's reserved for setting a fixed ray source -see above).
 
