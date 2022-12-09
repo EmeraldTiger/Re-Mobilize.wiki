@@ -4,12 +4,6 @@ Re:Mobilize is a mod by **EmeraldTiger** for id software's classic 1996 FPS game
 # Getting started
 Provided with Re:Mobilize is a .fgd file called remobilize.fgd, which can be loaded by any popular level editing program such as TrenchBroom. These will load the entity definitions for all three of the new mechanics. Also provided is a .wad file called rm_mechanics.wad, which includes the standard textures used by the mechanics. Once these are loaded, you will have the necessary tools to start building maps with these new mechanics.
 
-# Wiremeshes
-
-![image](https://user-images.githubusercontent.com/72394209/199227950-b75288b1-4b55-4f84-9bc2-555f7e82039a.png)
-
-Visually, these appear identical to trampolines, but instead of being on the floor, wiremeshes are always found on either walls or ceilings, making their purpose clear from context. They provide full freedom to move across walls and even ceilings in all directions. Moving across a wiremesh is as simple as using the jump button while your view angle faces the wiremesh. To detach from a wiremesh, simply look away from the surface you're holding onto and press jump to release yourself.
-
 # Lightpanels and Lighthooks
 
 ![image](https://user-images.githubusercontent.com/72394209/199228011-94955950-422c-4da6-adbb-588d8aa21867.png)
