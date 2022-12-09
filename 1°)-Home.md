@@ -1,20 +1,6 @@
 # Introduction
 Re:Mobilize is a mod by **EmeraldTiger** for id software's classic 1996 FPS game Quake, built on top of dumptruck_ds's excellent progs_dump development kit (version 3.0). In addition to including all of the new features and changes present in progs_dump, Re:Mobilize adds three new movement-based mechanics that unlock new possibilities for both players and mappers. These mechanics are as follows:
 
-# Trampolines
-
-![image](https://user-images.githubusercontent.com/72394209/199227913-c33a1bb9-05f4-4d44-ab4e-7fa688656e80.png)
-
-Constructed from a highly elastic configuration of super-durable intersecting wires, these latticework surfaces give the player an upwards boost proportional to the speed at which they fall onto it, much like a real-life trampoline. In other words, bigger falls mean bigger jumps. Furthermore, the player's current angle and forward velocity will be carried over, enabling players to cross large gaps with little effort. Hold the jump button as you land in order to ensure you are thrust into the air; you can release the jump button at any time to stop bouncing if needed. Trampolines also act as cushions for falls, so a player can land on one from any height without taking fall damage (you can even set up a trampoline so that it only acts as a cushion and doesn't bounce anyone).
-
-Last but not least, the trampoline is the only one of the three mechanics that monsters can interact with, as they can jump from ledges and bounce across them:
-
-[![Re:Mobilize: Monsters and trampoline interaction test](https://img.youtube.com/vi/8uW6Rjdpx2I/0.jpg)](https://www.youtube.com/watch?v=8uW6Rjdpx2I)
-
-Likewise, grenades will also be affected by trampolines:
-
-[![Re:Mobilize: Grenade and trampoline interaction test](https://img.youtube.com/vi/C0ouJ4zFpCE/0.jpg)](https://www.youtube.com/watch?v=C0ouJ4zFpCE)
-
 # Wiremeshes
 
 ![image](https://user-images.githubusercontent.com/72394209/199227950-b75288b1-4b55-4f84-9bc2-555f7e82039a.png)
