@@ -1,0 +1,1 @@
+This entity now supports spawnflag TRIGGER_CENTERPRINTALL like regular triggers.
