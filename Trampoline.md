@@ -22,6 +22,36 @@ The trampoline is composed of two parts: a trigger brush called trigger_trampoli
 
 By adjusting a trampoline's speed property, you tell which is the minimum absolute vertical speed (integer > 0) required by anything falling down on the trampoline to actually bounce (applies to player, monsters and grenades only). Below this value, the fallee lands normally without bouncing as on any regular floor (but takes no fall damage, if a player). You can set up a trampoline to never bounce by setting speed to -1. Only the "cushion effect" will then apply (the fact that the player landing on a trampoline never takes fall damage).
 
+## Entity details: trigger_trampoline
+Caveat: this entity can be tweaked in various ways, from how it sounds to how it operates. We recommend keeping these settings at their defaults unless you have a good reason to change them, as the player will be expecting their normal functionality when they see them in most cases. For advanced mapping, more tricky topics are detailed at the bottom of this page...
+
+### elasticity
+How much velocity is boosted after a bounce (ignoring gravity); default of 1 is perfectly elastic, values less than 1 will result in lower bounces, and values higher than 1 will provide a higher boost that is not physically possible. Small changes in elasticity greatly effect velocity; values between 0.9 and 1.1 are recommended, and the default of 1 should be used in almost all cases. If greater than 1, you are strongly urged to set maxbounce as well.
+
+### maxbounce
+The maximum vertical velocity that a player can achieve using the trampoline. Use of this is highly recommended if elasticity > 1, as otherwise the player will continue to gain upwards speed indefinitely. Default of 0 means no limit.
+
+### noise
+Specifies a custom sound file to play for the bounce sound. If set, this will override the "sounds" setting.
+
+### noise2
+Specifies a custom sound file to play for the soft landing (no bounce) sound. If set, this will override the "sounds" setting.
+
+### sounds
+Specifies a sound to play when the player bounces on the trampoline. Default is 0.
+
+0. Vibrating metal (default)
+1. Cloth/tapestry
+2. Cartoon
+3. Retro
+4. Wood
+5. Flesh
+
+### speed
+Specifies which is the minimum absolute vertical speed (integer > 0) required by anything falling down on the trampoline to actually bounce (applies to player, monsters and grenades only). Below this value, the fallee lands normally without bouncing as on any regular floor (but takes no fall damage, if a player).
+
+Give it the special -1 value to inhibit the bounce behavior. Only the "cushion effect" will then apply (the fact that the player landing on a trampoline never takes fall damage).
+
 # Events support
 It is possible to give a trampoline targets by setting the usual target to target4 and/or killtarget(2) properties.
 All those targets will be fired in 2 occasions:
