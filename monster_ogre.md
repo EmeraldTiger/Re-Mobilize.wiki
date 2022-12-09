@@ -1,0 +1,1 @@
+There is a bug in progs_dump 3.0 with ogres set to style 4 (lavaball ogres): one of their 2 death functions doesn't automatically spawn ammo upon death as all the other ogre death functions do. This is fixed in Re:Mobilize.
