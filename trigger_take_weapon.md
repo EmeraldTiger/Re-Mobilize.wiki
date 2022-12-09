@@ -6,3 +6,9 @@ This is still possible, but you can now also remove one or several weapons of yo
 
 The new Re:Mobilize behavior takes the precedence over the vanilla behavior if any of spawnflags, ammo_shells, ammo_nails, ammo_rockets or ammo_cells has a value > 0.
 Once the job done, the trigger becomes inactive (it can be reactivated later thanks to target_setstate if needed).
+
+**spawnflags** tells what weapon(s) to take from the player's inventory.
+
+**style** tells what to do with the ammo fields having a value > 0 (values <= 0 are ignored): add/subtract the value relatively to the current inventory value or set the absolute inventory value.
+
+If needed, the ammo values are cut off to always stay in the legal [0..100] range ([0..200] for nails).
