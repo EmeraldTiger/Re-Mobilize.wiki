@@ -1,0 +1,48 @@
+In progs_dump 3.0 when the player picked up a custom key, they have no visual indication the key was added to their inventory since custom keys are a progs_dump 3.0 addition for which, by definition, there is no dedicated slot in Quake's vanilla HUD.
+In Re:Mobilize, a new floating HUD allows the player to keep track of the custom keys they're holding.
+
+# Appearance conditions
+It will never show up in maps containing no custom keys.
+
+In maps containing custom keys, it will become available starting from the moment the player has picked up a custom key for the first time. Invisible by default, not to block the view during the normal game, it shows up when the user presses the HOOK key they've defined and disappears when the key is released.
+
+Since the key used is the same as for latching on a lightpanel, if a lightpanel is aimed at the moment the HOOK key is pressed, the mechanics activation takes the precedence over the HUD display.
+
+The other situation when the HUD won't respond to the HOOK key is when the player's sight line is less than 250 units (if they are looking at a close wall, for example). Indeed, the HUD is not really a HUD like the vanilla one. To be supported by any engine, it is not developed in CSQC but consists in entities spawned in the world at a distance of 250 units in front of the player. Anything closer would therefore hide them. Depending on the scenery layout, it is pretty easy to see that happen (eg. walls "eating" parts of the HUD). To check their inventory, the player would therefore better choose an open place rather than a cramped corridor.
+
+* Limitations
+In addition to the "wall eating HUD" issue described above, there are a few additional limitations:
+
+1. The HUD can display up to 5 custom keys at the same time. If your map is designed in such a way that a 6th key might be picked up whereas the HUD inventory is already full, that key will NEVER show up in the HUD inventory, even if slots are freed later on by using the corresponding keys. So it's important to design your map in such a way that the custom keys inventory will never contain more than 5 custom keys simultaneously. Game-wise it would work (under the hood the player is able to hold up to 23 custom keys) but since the HUD inventory can't follow, it would be visually inconsistent. So better don't.
+
+2. As its name suggests, the custom keys HUD inventory applies to custom keys only: the good old silver and gold keys are not concerned, as they already appear in Quake's standard HUD. Good news: that means they won't occupy 2 of the (only) 5 available slots!
+
+# HUD title
+By default the HUD title is a vanilla looking copper plate reading "Puzzle items". This wording was preferred over "Custom keys" as item_key_custom entities can use any kind of model and look like anything, not compulsorily like keys.
+
+Yet, in case you don't like it, you can customize the HUD title but giving the path of a replacement sprite in the world.mdl_head property.
+
+# HUD model
+There are 2 methods.
+## Built-in method
+The easy method consists in using the same model for the pick-up in game and for its representation in the HUD. If you go that way, you don't have anything special to do since it's the default.
+
+Yet, in case several items are in the player's inventory, they might not be well aligned if their model's origin is not visually aligned on their bounding box's center of gravity. To remedy to that annoyance, you can either use an external model editor like qME to edit all your items' models to be centered in their bounding boxes, or you can use the item_key_custom entity's view_ofs vector property. view_ofs will be applied as an offset to re-center the model visually in the HUD, while not affecting the entity's model position in game. The vector components are X forward, Y sideways, Z upward.
+
+## Custom method
+A pickup generally has a spinning model. Although looking nice in the HUD, such a model has a slight drawback: the spinning is engine-controlled and enforces the model's orientation in the 3D space. That's fine when you're looking at the model approximately at eye level. But if you look high up or far down, the model is seen respectively from below of from above, which may look odd in the HUD, especially considering the HUD title plate and captions will keep facing the player.
+
+When using a custom model for the HUD, the model is automatically flagged as "face_always", which remedies to this annoyance. Of course it works only if the custom model is not a spinning one too!
+
+Other reasons for wanting an alternate model for the HUD may be because the in-game model is too large to be suitable, or because you prefer a greyscale or sepia version, or even a sprite to convey a 2D HUD feeling.
+
+Put the path of your custom model or sprite in the item_key_custom entity's mdl_head property.
+
+# HUD caption
+Like in Quake's vanilla HUD, you can consider that the item's visual in the HUD is a sufficient reminder for the player. But unlike the good old silver and gold keys known by generations of player for ages, a custom key or puzzle item of yours won't be so universal and familiar, so a caption with its name may be a nice touch.
+
+Although looking like text, a caption must unfortunately be a sprite so that it can be carefully positioned on screen under its corresponding model (unlike text which is always either centered or put in the upper left part of the player's screen).
+
+Put the path of the caption sprite in the item_key_custom entity's mdl_body property.
+
+For how to not-too-painfully make such captions, read the tutorial below.
