@@ -36,7 +36,7 @@ Yet, in case several items are in the player's inventory, they might not be well
 
 ![image](https://user-images.githubusercontent.com/72394209/207377235-124acf7f-95df-4372-8e3f-1a5376ebe5bc.png)
 
-In the picture above, you can see how the mask's origin is sensibly shifted upwards in-game, compared to the two others. The view_ofs property allows to apply a correction so that in the HUD it's looking even with its neighbors.
+In the picture above, you can see how the mask's origin is sensibly shifted upwards in-game, compared to the two others. The view_ofs property allows to apply a correction so that in the HUD it's looking even with its neighbors (cf. at the top of the page).
 
 ## Custom method
 A pickup generally has a spinning model. Although looking nice in the HUD, such a model has a slight drawback: the spinning is engine-controlled and enforces the model's orientation in the 3D space. That's fine when you're looking at the model approximately at eye level. But if you look high up or far down, the model is seen respectively from below of from above, which may look odd in the HUD, especially considering the HUD title plate and captions will keep facing the player.
