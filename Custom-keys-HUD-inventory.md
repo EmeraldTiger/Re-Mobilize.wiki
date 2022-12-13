@@ -10,7 +10,7 @@ Since the key used is the same as for latching on a lightpanel, if a lightpanel 
 
 The other situation when the HUD won't respond to the HOOK key is when the player's sight line is less than 250 units (if they are looking at a close wall, for example). Indeed, the HUD is not really a HUD like the vanilla one. To be supported by any engine, it is not developed in CSQC but consists in entities spawned in the world at a distance of 250 units in front of the player. Anything closer would therefore hide them. Depending on the scenery layout, it is pretty easy to see that happen (eg. walls "eating" parts of the HUD). To check their inventory, the player would therefore better choose an open place rather than a cramped corridor.
 
-* Limitations
+# Limitations
 In addition to the "wall eating HUD" issue described above, there are a few additional limitations:
 
 1. The HUD can display up to 5 custom keys at the same time. If your map is designed in such a way that a 6th key might be picked up whereas the HUD inventory is already full, that key will NEVER show up in the HUD inventory, even if slots are freed later on by using the corresponding keys. So it's important to design your map in such a way that the custom keys inventory will never contain more than 5 custom keys simultaneously. Game-wise it would work (under the hood the player is able to hold up to 23 custom keys) but since the HUD inventory can't follow, it would be visually inconsistent. So better don't.
