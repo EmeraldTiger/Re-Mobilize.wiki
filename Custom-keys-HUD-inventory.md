@@ -1,6 +1,9 @@
 In progs_dump 3.0 when the player picked up a custom key, they have no visual indication the key was added to their inventory since custom keys are a progs_dump 3.0 addition for which, by definition, there is no dedicated slot in Quake's vanilla HUD.
 In Re:Mobilize, a new floating HUD allows the player to keep track of the custom keys they're holding.
 
+![image](https://user-images.githubusercontent.com/72394209/207376852-0be26094-7fe4-4ecf-955d-18e6db5bf4e3.png)
+
+
 # Appearance conditions
 It will never show up in maps containing no custom keys.
 
@@ -9,6 +12,8 @@ In maps containing custom keys, it will become available starting from the momen
 Since the key used is the same as for latching on a lightpanel, if a lightpanel is aimed at the moment the HOOK key is pressed, the mechanics activation takes the precedence over the HUD display.
 
 The other situation when the HUD won't respond to the HOOK key is when the player's sight line is less than 250 units (if they are looking at a close wall, for example). Indeed, the HUD is not really a HUD like the vanilla one. To be supported by any engine, it is not developed in CSQC but consists in entities spawned in the world at a distance of 250 units in front of the player. Anything closer would therefore hide them. Depending on the scenery layout, it is pretty easy to see that happen (eg. walls "eating" parts of the HUD). To check their inventory, the player would therefore better choose an open place rather than a cramped corridor.
+
+![image](https://user-images.githubusercontent.com/72394209/207376997-60acd145-e8b2-4e4d-8a9a-9074c2e93392.png)
 
 # Limitations
 In addition to the "wall eating HUD" issue described above, there are a few additional limitations:
@@ -28,6 +33,10 @@ There are 2 methods.
 The easy method consists in using the same model for the pick-up in game and for its representation in the HUD. If you go that way, you don't have anything special to do since it's the default.
 
 Yet, in case several items are in the player's inventory, they might not be well aligned if their model's origin is not visually aligned on their bounding box's center of gravity. To remedy to that annoyance, you can either use an external model editor like qME to edit all your items' models to be centered in their bounding boxes, or you can use the item_key_custom entity's view_ofs vector property. view_ofs will be applied as an offset to re-center the model visually in the HUD, while not affecting the entity's model position in game. The vector components are X forward, Y sideways, Z upward.
+
+![image](https://user-images.githubusercontent.com/72394209/207377235-124acf7f-95df-4372-8e3f-1a5376ebe5bc.png)
+
+In the picture above, you can see how the mask's origin is sensibly shifted upwards in-game, compared to the two others. The view_ofs property allows to apply a correction so that in the HUD it's looking even with its neighbors.
 
 ## Custom method
 A pickup generally has a spinning model. Although looking nice in the HUD, such a model has a slight drawback: the spinning is engine-controlled and enforces the model's orientation in the 3D space. That's fine when you're looking at the model approximately at eye level. But if you look high up or far down, the model is seen respectively from below of from above, which may look odd in the HUD, especially considering the HUD title plate and captions will keep facing the player.
