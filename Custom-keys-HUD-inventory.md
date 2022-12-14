@@ -91,6 +91,10 @@ Now it's time to turn the picture into a game asset. I open the image file with 
 
 Then I reopen the sprite with Fimg. This time some metadata have appeared in the file property box. The one I'm interested in is Orientation. By default it's set to 'VP Parallel Upright' which correspond to how sprites look in Doom: their yaw is automatically adjusted in the 3D world so that they always face the player, yet you can see them from above of from below and they are deformed accordingly. This option might be suitable if you use spinning models in your HUD since the models and their captions will have a matching orientation. Personally I favor the 'VP Parallel Oriented' option: the sprite will always face the player, including pitch-wise, which guarantees the best caption legibility under any angle (since the caption will be angle-immune).
 
-![image](https://user-images.githubusercontent.com/72394209/207585349-a872c51c-7c7c-4d76-8953-89edd243b6bb.png)
+![image](https://user-images.githubusercontent.com/72394209/207585636-5bc7c0d7-15f1-4932-8a9e-07047e8f57a5.png)
 
 Another option has to be checked: in the frame options box, the Origin X should be center, and the Y origin set to 0.
+
+![image](https://user-images.githubusercontent.com/72394209/207586106-ceb87d1a-9491-4dd3-bc5f-aba1bf35a45c.png)
+
+The 'Origin Mode' button is also a good way to get a visual feedback on where the sprite origin is. The sake of harmony, all caption sprites in your map should be top centered as in the screenshot.
