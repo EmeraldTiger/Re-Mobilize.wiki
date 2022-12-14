@@ -77,24 +77,27 @@ I copy/paste each letter forming the caption on my template caption picture whic
 
 ![image](https://user-images.githubusercontent.com/72394209/207579967-572df176-9b91-43b8-ac59-61a68bd393a0.png)
 
-For the screenshots at the top of this page I chose a size of 54x24 pixels, which corresponds to 3 rows of 7 chars. That is not many so my captions would better not be too verbose! You can of course opt for bigger captions, as long as they don't overlap on each other due to the distance between them. This distance is 70 units default, but you can change it by setting the worldspan's distance property, to allow for wider captions with longer words.
+For the screenshots at the top of this page I chose a size of 54x24 pixels, which corresponds to 3 rows of 7 chars. That is not many so my captions would better not be too verbose! You can of course opt for bigger captions, as long as they don't overlap on each other due to the distance between them. This distance is 70 units default, but you can change it by setting the worldspan's **distance ** property, to allow for wider captions with longer words.
 
 ![image](https://user-images.githubusercontent.com/72394209/207582262-20c4555a-f61d-47dd-955d-8d6d93a40da0.png)
 
-Once the words are formed and centered, I turn all the black pixels to pink thanks to Paintshop's Color Replacer. Pink is not a color in Quake. I had to edit the picture palette specifically to use it, and I assigned it to the palette index #255. Pixels with this palette index will be transparent in game. If had had left them black, Paintshop (which is a general purpose gfx editor unknowing of Quake's specificities) would likely assigned them to the first black palette index which is 0 (used by Quake for opaque pitch black pixels). Even if the picture is saved with a pink background due to the palette change, Quake will ignore the picture's palette and use its own palette. So, no matter the colore as far as the index is correct, everything is fine.
+Once the words are formed and centered, I turn all the black pixels to pink thanks to Paintshop's 'Color Replacer'. Pink is not a color in Quake. I had to edit the picture palette specifically to use it, and I assigned it to the palette index #255. Pixels with this palette index will be transparent in game. If I would leave them black, Paintshop (which is a general purpose gfx editor unknowing of Quake's tricks) would likely assign them to the first black palette index which is 0 (used by Quake for opaque pitch black pixels). Even if the picture is saved with a pink background due to the palette change, Quake will ignore the picture's palette and use its own palette. So no matter the actual color, if the index is correct everything is fine.
 
 In the screenshot above, you can also notice that I turned all the fullbright pixels (last 2 palette rows) to a shiny light green which is not a normal Quake color either. That's a trick I always use to be sure I won't accidentally use any fullbrights color when doing some gfx work. They would instantly jump at my face!
 
 Now it's time to turn the picture into a game asset. I open the image file with Fimg and save it right away as a sprite by simply giving it the .spr extension (that's the magic of the "Supported" option), then I close Fimg.
 
-![image](https://user-images.githubusercontent.com/72394209/207585294-5b16311f-f37a-4a85-beb2-43a9b8255937.png)
+![image](https://user-images.githubusercontent.com/72394209/207597588-56475a2c-f813-4fcd-8f95-84203268f01b.png)
 
-Then I reopen the sprite with Fimg. This time some metadata have appeared in the file property box. The one I'm interested in is Orientation. By default it's set to 'VP Parallel Upright' which correspond to how sprites look in Doom: their yaw is automatically adjusted in the 3D world so that they always face the player, yet you can see them from above of from below and they are deformed accordingly. This option might be suitable if you use spinning models in your HUD since the models and their captions will have a matching orientation. Personally I favor the 'VP Parallel Oriented' option: the sprite will always face the player, including pitch-wise, which guarantees the best caption legibility under any angle (since the caption will be angle-immune).
+Then I reopen the sprite with Fimg. This time some metadata have appeared in the 'File Properties' box. The one I'm interested in is 'Orientation'. By default it's set to 'VP Parallel Upright' which correspond to how sprites look in Doom: their yaw is automatically adjusted in the 3D world so that they always face the player, yet you can see them from above of from below and they are deformed accordingly. This option might be suitable if you use spinning models in your HUD since the models and their captions will have a matching orientation. Personally I favor the 'VP Parallel Oriented' option: the sprite will always face the player, including pitch-wise, which guarantees the best caption legibility under any angle (since the caption will be angle-immune).
 
 ![image](https://user-images.githubusercontent.com/72394209/207585636-5bc7c0d7-15f1-4932-8a9e-07047e8f57a5.png)
 
-Another option has to be checked: in the frame options box, the Origin X should be center, and the Y origin set to 0.
+A second option has to be checked: in the 'Frame Properties' box, the 'Origin X' should be center (that is set to half of the sprite's width), and the 'Origin Y' set to 0.
 
 ![image](https://user-images.githubusercontent.com/72394209/207586106-ceb87d1a-9491-4dd3-bc5f-aba1bf35a45c.png)
 
-The 'Origin Mode' button is also a good way to get a visual feedback on where the sprite origin is. The sake of harmony, all caption sprites in your map should be top centered as in the screenshot.
+The 'Origin Mode' button is also a good way to get a visual feedback on where the sprite origin is. For the sake of harmony, all caption sprites in your map should be top centered as in the screenshot.
+
+## Getting wilder
+Since a caption is a sprite, that is a picture, you are not forced to follow the guidelines above meant to get a "vanilla" look and feel. You may as well use any fancy font of your own, graphics, or even a 3D mdl file. Technically a HUD item is made of one model or sprite on top of another one. It allows for some freedom to make experiences...
