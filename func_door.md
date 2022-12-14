@@ -1,0 +1,1 @@
+The new "Use key silently" spawnflag bypasses the usual message and sound emitted when a key was used to trigger the door.
