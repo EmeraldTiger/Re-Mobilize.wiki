@@ -54,4 +54,41 @@ Although looking like text, a caption must unfortunately be a sprite so that it 
 
 Put the path of the caption sprite in the item_key_custom entity's mdl_body property.
 
-For how to not-too-painfully make such captions, read the tutorial below.
+For how to not-too-painfully make such captions, read the tutorial below by Inky.
+
+## How to make a caption sprite
+Here is my personal method. It's not necessarily the best or the only one, but it allowed to make the captions in this page's screenshots within minutes.
+
+The key idea is that texts in Quake (in-game centered messages, console messages, etc.) are not written in a real font but are made of little square pictures (each representing a single character) put one after each other in a row.
+
+I use the Quake conchars at scale 1/2 as the chars source:
+
+![image](https://user-images.githubusercontent.com/72394209/207578323-ffeb8f5c-a4df-4205-9032-12bd8529e639.png)
+
+Each character there is 8x8 pixels. Since it's not easy to figure out how the space is divided in 8x8 units due to many black pixels, in Paintshop I added a 8x8 semi-transparent chessboard layer on top of the char table:
+
+![image](https://user-images.githubusercontent.com/72394209/207580752-7724ad50-d609-4818-89b8-07fee698534e.png)
+
+In Paintshop my active layer is the one underneath (where I select each square) but the superimposed chessboard helps me not to accidentally select pixels belonging to the neighbor square:
+
+![image](https://user-images.githubusercontent.com/72394209/207580801-54bd8e27-3473-414b-8156-c1bc7a33f066.png)
+
+I copy/paste each letter forming the caption on my template caption picture which has a fixed size. This predefined size is the same for all captions, so I'm sure they'll all look even in game.
+
+![image](https://user-images.githubusercontent.com/72394209/207579967-572df176-9b91-43b8-ac59-61a68bd393a0.png)
+
+For the screenshots at the top of this page I chose a size of 54x24 pixels, which corresponds to 3 rows of 7 chars. That is not many so my captions would better not be too verbose! You can of course opt for bigger captions, as long as they don't overlap on each other due to the distance between them. This distance is 70 units default, but you can change it by setting the worldspan's distance property, to allow for wider captions with longer words.
+
+![image](https://user-images.githubusercontent.com/72394209/207582262-20c4555a-f61d-47dd-955d-8d6d93a40da0.png)
+
+Once the words are formed and centered, I turn all the black pixels to pink. Pink is not a color in Quake. I had to edit the picture palette specifically to use it, and I assigned it to the palette index #255. Pixels with this palette index will be transparent in game. If had had left them black, Paintshop (which is a general purpose gfx editor unknowing of Quake's specificities) would likely assigned them to the first black palette index which is 0 (used by Quake for opaque pitch black pixels). Even if the picture is saved with a pink background due to the palette change, Quake will ignore the picture's palette and use its own palette. So, no matter the colore as far as the index is correct, everything is fine.
+
+In the screenshot above, you can also notice that I turned all the fullbright pixels (last 2 palette rows) to a shiny light green which is not a normal Quake color either. That's a trick I always use to be sure I won't accidentally use any fullbrights color when doing some gfx work. They would instantly jump at my face!
+
+Now it's time to turn the picture into a game asset. I open the image file with Fimg and save it right away as a sprite by simply giving it the .spr extension (that's the magic of the "Supported" option), then I close Fimg.
+
+![image](https://user-images.githubusercontent.com/72394209/207584416-c3e476c1-4c67-405d-849f-1033247ff202.png)
+
+Then I reopen the sprite with Fimg. This time some metadata have appeared in the file property box. The one I'm interested in is Orientation. By default it's set to X which correspond to how sprites look in Doom: their yaw is automatically adjusted in the 3D world so that they always face the player, yet you can see them from above of from below and they are deformed accordingly. This option might be suitable if you use spinning models in your HUD since the models and their captions will have a matching orientation. Personally I favor the Y option: the sprite will always face the player, including pitch-wise, which guarantees the best caption legibility under any angle (since the caption will be angle-immune).
+
+Another option has to be checked: in the frame options box, the Origin X should be center, and the Y origin set to 0.
