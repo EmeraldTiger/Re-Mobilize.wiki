@@ -48,7 +48,7 @@ Other reasons for wanting an alternate model for the HUD may be because the in-g
 Put the path of your custom model or sprite in the item_key_custom entity's mdl_head property.
 
 # HUD caption
-Like in Quake's vanilla HUD, you can consider that the item's visual in the HUD is a sufficient reminder for the player. But unlike the good old silver and gold keys known by generations of player for ages, a custom key or puzzle item of yours won't be so universal and familiar, so a caption with its name may be a nice touch.
+Like in Quake's vanilla HUD, you can consider that the item's visual in the HUD is a sufficient reminder for the player. But unlike the good old silver and gold keys known by generations of player for ages, a custom key or puzzle item of yours won't be so universal and familiar, so a caption with its name may be a nice touch and possibly hint at where it's needed.
 
 Although looking like text, a caption must unfortunately be a sprite so that it can be carefully positioned on screen under its corresponding model (unlike text which is always either centered or put in the upper left part of the player's screen).
 
