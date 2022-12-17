@@ -39,6 +39,9 @@ Specifies a preset collection of sounds for attaching to, detaching from, using,
 0. Electric (default)
 1. Magical
 
+### spawnflags
+Advanced settings described in the following sections.
+
 ### speed
 Speed at which the lighthook pulls the player (not the hook itself, which is infinitely fast); default 500.
 
@@ -75,3 +78,9 @@ The recommended setup consists in having your lightpanel target a trigger_filter
 It is possible to divert the lightpanel from its primary purpose by setting the "Aim only" spawnflag. With this spawnflag checked, a lightpanel doesn't pull the player anymore when the HOOK key is pressed, while keeping its other features: ability to be aimed at by the player, to display a visual tracer (or not, if you set the tracer model to "progs/s_null.spr") and to trigger targets upon events (see above).
 
 In conjunction with exploiting the STATE_RM_AIMING event, that special setting may turn the lightpanel into an interesting (and a bit different) variant of progs_dump's trigger_look.
+
+# Player noclip
+
+This spawnflag makes the lightpanel non solid for the player. When the player would normally bump into the lightpanel surface, they will instead be propelled through it like by a slingshot, keeping all their momentum.
+
+This spawnflag can be combined with 'Aim only' and a "progs/s_null.spr" tracer to turn a lightpanel into a force field: it acts like a wall the player can pass through but neither the monsters nor the weapon shots. The player can therefore gain an invulnerable protection against their melee or range opponents. On the other hand they can't shot them from the safe place and must take the risk of leaving the protected area to fight.
