@@ -86,11 +86,12 @@ This spawnflag makes the lightpanel non solid for the player. When the player wo
 This spawnflag can be combined with 'Aim only' and a "progs/s_null.spr" tracer to turn a lightpanel into a force field: it acts like a wall the player can pass through but neither the monsters nor the weapon shots. The player can therefore gain an invulnerable protection against their melee or range opponents. On the other hand they can't shot them from the safe place and must take the risk of leaving the protected area to fight.
 
 The combinations can be summed up this way:
-
-                     +-------------------------+-----------------------+
-                     | Player noclip unchecked | Player noclip checked |
-+--------------------+-------------------------+-----------------------+
-| Aim only unchecked | Classic lightpanel      | Slingshot lightpanel  |
-+--------------------+-------------------------+-----------------------+
-| Aim only checked   | Aim-only panel          | Force field           |
-+--------------------+-------------------------+-----------------------+
+```
+                       +-------------------------+-----------------------+
+                       | Player noclip unchecked | Player noclip checked |
+  +--------------------+-------------------------+-----------------------+
+  | Aim only unchecked | Classic lightpanel      | Slingshot lightpanel  |
+  +--------------------+-------------------------+-----------------------+
+  | Aim only checked   | Aim-only panel          | Force field           |
+  +--------------------+-------------------------+-----------------------+
+```
