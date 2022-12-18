@@ -1,1 +1,1 @@
-The new "Use key silently" spawnflag bypasses the usual message and sound emitted when a key was used to fire the trigger.
+The new message2 property lets you specify a custom message when a key was used to trigger the trigger.
