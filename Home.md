@@ -27,13 +27,13 @@ A map designed to show how the different settings mentioned in the previous sect
 
 ![image](https://user-images.githubusercontent.com/72394209/199231313-bc129ee9-2477-47aa-8e7b-b6a988de0694.png)
 
-## Ranger Dynamics (rm_dynamics_b3)
+## Ranger Dynamics (rm_dynamics)
 A work-in-progress map that is intended to teach players how to use the new mechanics, showing off various ways in which they can be creatively utilized in level design.
 
 ![image](https://user-images.githubusercontent.com/72394209/199231274-364e63f2-cb31-47b6-9cd7-a3eedc0f0b25.png)
 
-## rm_test_riktoi_textured
-Currently unnamed, this close-quarters map by riktoi features several creative uses of the mechanics.
+## Concrete Substratum (rm_substratum)
+This close-quarters map by riktoi features several creative uses of the mechanics.
 
 ![image](https://user-images.githubusercontent.com/8624534/199641664-e3b8ec5a-c8e6-4d12-83b4-4c0f6d1b08f0.png)
 
