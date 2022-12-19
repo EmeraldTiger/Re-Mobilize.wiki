@@ -40,7 +40,12 @@ Specifies a preset collection of sounds for attaching to, detaching from, using,
 1. Magical
 
 ### spawnflags
-Advanced settings described in the following sections.
+Those custom setups change how a lightpanel behaves.
+1. Aim only
+2. Player noclip
+4. Non rotating tracer
+
+'Non rotating tracer' prevents the tracer from rotating. The others are detailed in the next sections of this document.
 
 ### speed
 Speed at which the lighthook pulls the player (not the hook itself, which is infinitely fast); default 500.
