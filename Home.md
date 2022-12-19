@@ -1,7 +1,7 @@
 Welcome to the Re:Mobilize wiki! 🙂
  
 # Introduction
-Re:Mobilize is a mod by **EmeraldTiger** for id software's classic 1996 FPS game Quake, built on top of dumptruck_ds's excellent progs_dump development kit (version 3.0). In addition to including all of the new features and changes present in progs_dump, Re:Mobilize brings them to a new level by improving them in various ways and offering brand new exclusive features in the very spirit of progs_dump.
+Re:Mobilize is a mod by **EmeraldTiger**, with major development and coding support by **Inky**, for id software's classic 1996 FPS game Quake, built on top of dumptruck_ds's excellent progs_dump development kit (version 3.0). In addition to including all of the new features and changes present in progs_dump, Re:Mobilize brings them to a new level by improving them in various ways and offering brand new exclusive features in the very spirit of progs_dump.
 
 But above all, Re:Mobilize's signature features are three new movement-based mechanics that unlock new possibilities for both players and mappers:
 * [Trampolines](https://github.com/EmeraldTiger/Re-Mobilize/wiki/Trampoline)
