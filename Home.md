@@ -45,6 +45,8 @@ The .map source files are provided with the installation for level designers to 
 
 **dumptruck_ds** for progs_dump & the progs_dump ladder code, used as a base for the wiremesh.
 
+**Inky** for various suggestions/improvements to the mechanics, including custom sound support and alternative textures, additional features to progs_dump 3.0, and major development support/assistance.
+
 **Rogue Software** for the grappling hook code from Dissolution of Eternity, used as a base for the lighthook/lightpanel.
 
 **Grue** for providing support and assistance in the very early stages of the mod's development.
