@@ -39,9 +39,12 @@ A map designed to show how the different settings mentioned in the previous sect
 ![image](https://user-images.githubusercontent.com/72394209/199231313-bc129ee9-2477-47aa-8e7b-b6a988de0694.png)
 
 ## Ranger Dynamics (rm_dynamics)
-A work-in-progress map that is intended to teach players how to use the new mechanics, showing off various ways in which they can be creatively utilized in level design.
+Intended to teach players how to use the new mechanics, showing off various ways in which they can be creatively utilized in level design.
 
 ![image](https://user-images.githubusercontent.com/72394209/199231274-364e63f2-cb31-47b6-9cd7-a3eedc0f0b25.png)
+
+## Waterfront Citadel (rm_waterfront_a1)
+A challenging medieval map in which your wise usage of the mechanics can make the difference between life or death.
 
 The .map source files are provided with the installation for level designers to study.
 
