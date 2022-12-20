@@ -17,8 +17,6 @@ Provided with Re:Mobilize is a .fgd file called remobilize.fgd, which can be loa
 # Showcase maps
 As of this time of writing, Re:Mobilize comes with 4 maps:
 
-![image](https://user-images.githubusercontent.com/72394209/199231274-364e63f2-cb31-47b6-9cd7-a3eedc0f0b25.png)
-
 ## Concrete Substratum (rm_substratum)
 This close-quarters map by riktoi features several creative uses of the mechanics.
 
@@ -36,6 +34,8 @@ A map designed to show how the different settings mentioned in the previous sect
 
 ## Ranger Dynamics (rm_dynamics)
 A work-in-progress map that is intended to teach players how to use the new mechanics, showing off various ways in which they can be creatively utilized in level design.
+
+![image](https://user-images.githubusercontent.com/72394209/199231274-364e63f2-cb31-47b6-9cd7-a3eedc0f0b25.png)
 
 The .map source files are provided with the installation for level designers to study.
 
