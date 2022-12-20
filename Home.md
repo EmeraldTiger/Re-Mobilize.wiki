@@ -46,6 +46,8 @@ Intended to teach players how to use the new mechanics, showing off various ways
 ## Waterfront Citadel (rm_waterfront_a1)
 A challenging medieval map in which your wise usage of the mechanics can make the difference between life or death.
 
+![image](https://user-images.githubusercontent.com/8624534/208626385-1cff8108-b54c-4f51-9797-3cc65a9127c0.png)
+
 The .map source files are provided with the installation for level designers to study.
 
 # Credits
