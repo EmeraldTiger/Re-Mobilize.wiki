@@ -48,8 +48,6 @@ A challenging medieval map in which your wise usage of the mechanics can make th
 
 ![image](https://user-images.githubusercontent.com/8624534/208626385-1cff8108-b54c-4f51-9797-3cc65a9127c0.png)
 
-The .map source files are provided with the installation for level designers to study.
-
 # Credits
 
 **id software** for Quake
