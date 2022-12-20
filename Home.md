@@ -27,6 +27,12 @@ A simply-textured map intended for level designers to study to learn how to effe
 
 ![image](https://user-images.githubusercontent.com/72394209/199231370-b3ef2f3d-9296-4460-a819-5d7c5fd11e9c.png)
 
+## Inventory (inventory)
+A map designed to demonstrate Inky's Puzzle Items HUD feature for use with progs_dump's custom keys.
+
+![image](https://user-images.githubusercontent.com/8624534/208552594-4d2ce910-bdfe-40ff-968c-4938b3b6ae70.png)
+
+
 ## Settings (settings)
 A map designed to show how the different settings mentioned in the previous section affect the functionality of the mechanics.
 
