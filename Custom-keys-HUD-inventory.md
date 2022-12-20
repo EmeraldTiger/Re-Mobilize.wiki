@@ -25,7 +25,7 @@ In addition to the "wall eating HUD" issue described above, there are a few addi
 # HUD title
 By default the HUD title is a vanilla looking copper plate reading "Puzzle items". This wording was preferred over "Custom keys" as item_key_custom entities can use any kind of model and look like anything, not compulsorily like keys.
 
-Yet, in case you don't like it, you can customize the HUD title but giving the path of a replacement sprite in the world.mdl_head property.
+Yet, in case you don't like it, you can customize the HUD title by giving the path of a replacement sprite in the world.mdl_head property.
 
 # HUD model
 There are 2 methods.
