@@ -8,7 +8,6 @@ But above all, Re:Mobilize's signature features are three new movement-based mec
 * [Wiremeshes](https://github.com/EmeraldTiger/Re-Mobilize/wiki/Wiremesh)
 * [Lightpanels](https://github.com/EmeraldTiger/Re-Mobilize/wiki/Lightpanel)
 
-# Fall Damage
 In addition to the three aforementioned signature mechanics, Re:Mobilize makes one adjustment to standard Quake gameplay: Players will continue to take fall damage from extended heights, as with the regular game; however, if a fall would otherwise result in the player's death, the player will be left with 1 health instead. As a result, players can never die as a result of falls. This relatively minor change to gameplay was purposefully implemented to allow for large jumps in maps involving trampolines or lighthooks, which may unavoidably result in the player taking damage. Without this change to fall mechanics, a player with 5 or less health could find themselves in a situation where it would be impossible to progress, as doing so would require taking fatal damage.
 
 # Getting started
