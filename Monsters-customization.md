@@ -1,0 +1,3 @@
+Progs_dump 3.0 offers unprecedented options to customize the Quake stock monsters with new models.
+Yet if a replacement model is visually quite different in size from the original model it replaces, the monster hitbox should be adjusted accordingly (which is not supported by progs_dump 3.0).
+The .mdlsz property is now supported by all monsters, dead monsters and various pickups to override their default size, and works the same as its implementation for misc_model in progs_dump 3.0.
