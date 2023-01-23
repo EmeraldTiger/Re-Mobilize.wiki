@@ -47,15 +47,15 @@ Specifies a sound to play when the player bounces on the trampoline. Default is 
 4. Wood
 5. Flesh
 
-### speed
-Specifies which is the minimum absolute vertical speed (integer > 0) required by anything falling down on the trampoline to actually bounce (applies to player, monsters and grenades only). Below this value, the fallee lands normally without bouncing as on any regular floor (but takes no fall damage, if a player).
-
-Give it the special -1 value to inhibit the bounce behavior. Only the "cushion effect" will then apply (the fact that the player landing on a trampoline never takes fall damage).
-
 ### spawnflags
 The "Angled" spawnflag, if enabled, overrides the default upwards orientation used by trampolines; instead, the game will trace a line from the origin of the entity that hit the trampoline downwards to the surface below. The angle at which the bouncing entity will travel will be based on the surface normal returned from this trace. This means that, if the trigger_trampoline brush is situated above an angled solid brush, the player will bounce off of it as they'd expect to, instead of directly upwards. This enables the creation of sloped/angled trampolines, but does **not** allow for wall or ceiling trampolines (a feature that will not be implemented due to potential confusion with wiremeshes), due to the downwards trace test, which would run parallel to a wall or away from the ceiling.
 
 Due to engine limitations, non-axial trampolines - ones made of non-cubic brushes and/or ones rotated at angles that are not multiples of 90 - will not behave as expected; instead, a bounding box will be created to surround the extents of the brush. To create an angled trampoline, you'll need to use multiple separate trigger_trampoline brushes assembled in a staircase pattern, which closely approximate the shape/angle of the brush. As these are nonsolid, they'll be ignored by the downward trace.
+
+### speed
+Specifies which is the minimum absolute vertical speed (integer > 0) required by anything falling down on the trampoline to actually bounce (applies to player, monsters and grenades only). Below this value, the fallee lands normally without bouncing as on any regular floor (but takes no fall damage, if a player).
+
+Give it the special -1 value to inhibit the bounce behavior. Only the "cushion effect" will then apply (the fact that the player landing on a trampoline never takes fall damage).
 
 # Events support
 It is possible to give a trampoline targets by setting the usual target to target4 and/or killtarget(2) properties.
