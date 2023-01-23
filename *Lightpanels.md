@@ -3,6 +3,7 @@
 ![image](https://user-images.githubusercontent.com/72394209/199228011-94955950-422c-4da6-adbb-588d8aa21867.png)
 
 These glowing panels have a distinctive pattern. In base-themed maps they look like glowing grids, whereas in medieval and runic maps they take the appearance of glowing runes. Whenever the player sees a lightpanel, they can latch onto it and propel themselves towards it simply by looking at any point on the surface of the panel and holding the hook button (default binding RMB/Right Mouse Button). When the player looks at a lightpanel, a large red indicator will appear on the screen, showing where the lighthook beam will fire. Unlike many standard grappling hooks seen in other mods, lighthooks instantly attach to their target, so there is no need to wait for the hook to travel; however, the player will still move toward the panel at a finite speed while being pulled. At any time, the player can detach from a lightpanel by releasing the hook button. Some lightpanels are disabled at first and must be enabled by triggers.
+
 Lightpanels can also be used with advanced setups drastically changing their behavior and bringing some brand new gameplay flavors! (see at the bottom of this page).
 
 # How to create a lightpanel
