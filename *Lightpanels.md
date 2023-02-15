@@ -65,8 +65,8 @@ Point to an info_notnull to make that entity the mandatory origin of the hook ra
 ### targetname
 By default, lightpanels are enabled and ready-to-use on map startup. If a targetname is specified, the lightpanel will be disabled on map start, and must be activated by an external trigger.
 
-### targetname2
-Unlike targetname, this will not disable the lightpanel on map startup, nor can toggling it be done through it. Instead, this field, when targeted by a target_autohook entity, can be used to forcefully hook players and even monsters. See [target_autohook](https://github.com/EmeraldTiger/Re-Mobilize/wiki/target_autohook) for more information.
+### netname
+If the name of this field is shared with a target_autohook's corresponding netname field, can be used to forcefully hook players, monsters, and items. See [target_autohook](https://github.com/EmeraldTiger/Re-Mobilize/wiki/target_autohook) for more information.
 
 # Events support
 It is possible to give a lightpanel targets by setting the target2 to target4 and/or killtarget(2) properties (⚠ Caution: avoid the target property as it's reserved for setting a fixed ray source -see above).
