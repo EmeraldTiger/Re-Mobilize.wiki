@@ -1,0 +1,1 @@
+misc_explobox and misc_explobox2 are able to fire targets upon explosion.
