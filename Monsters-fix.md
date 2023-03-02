@@ -1,0 +1,1 @@
+A monster's targets were not taken into account if .target was not set. For example a monster could not ONLY killtarget something.
