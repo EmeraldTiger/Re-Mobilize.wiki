@@ -15,6 +15,10 @@ trigger_filter can also check an entity's maxbounce property. This integer prope
 
 Also supported: .frame property (notably useful to trigger something when a misc_model has accomplished an animation sequence).
 
+# New string properties checks
+* When targeting the "targetname" field, you can now optionally give shardvalue the value 2, 3 or 4 to filter targetname2, targetname3 or targetname4.
+* When targeting the "target" field, you can now optionally give shardvalue the value 2, 3 or 4 to filter targetname2, targetname3 or targetname4, -1 or -2 to filter killtarget or killtarget2.
+
 # New vector properties checks
 trigger_filter can now check the following vector fields. The available checks are float checks only for the moment, so the vector's coordinate to check must first be chosen thanks to the shardvalue setting.
 * origin
