@@ -17,6 +17,10 @@ You may want to use a custom texture for the lightpanel, and that custom texture
 ## Entity details: func_hook
 Caveat: this entity can be tweaked in various ways, from how it sounds to how it operates. We recommend keeping these settings at their defaults unless you have a good reason to change them, as the player will be expecting their normal functionality when they see them in most cases. For advanced mapping, more tricky topics are detailed at the bottom of this page...
 
+### distance
+Specifies the distance the lightpanel tracer model shows up in from of the player (200 units default).
+Useful in case of aim-only use of a lightpanel in a cramped space.
+
 ### mdl
 Specifies a custom model for the tracer. For best results, the custom model should be extremely thin, with the part of the mesh facing the player oriented towards the X-axis.
 
