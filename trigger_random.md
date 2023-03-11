@@ -13,3 +13,8 @@ If at least 1 target has an impulse, the others should have one too (defaulting 
 So in order to get every target the same chance of being chosen, give them no .impulse and they'll all be 1.
 
 Example: 3 targets of impulse respectively 3, 2 and 1 --> Total cumulated impulse is 6 so the 1st target will have half chances to be chosen, the 2nd 1/3 chances and the third 1/6 chances.
+
+### pain_target
+Use this property to specify target(s) to fire when no entity whose targetname matches self.target was found.
+Useful once all the random targets were consumed.
+Also interesting with only 1 random target (which is not so random anymore since its probability is 1): if the target exists then it's fired, otherwise pain_target is fired. It can be extremely useful even out of "random" scenarios to trigger actions depending on a target existing or not in the map.
