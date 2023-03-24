@@ -1,5 +1,7 @@
 Coming straight from [Inky's memorable **Church of the Unholy** must-play Quake mod](https://www.youtube.com/watch?v=kJ9LreBqdOE), this new trigger randomly triggers only one of its targets.
 
+Suppose you have N entities and want to only trigger one of them randomly. Then give them all the same targetname, and put that targetname in trigger_random's target property. Don't use target2-target4: they are processed like normal, so they're ALL triggered each time trigger_random is used.
+
 Eligible target entities are only those which are not inactive and whose targetname property matches trigger_random's target property.
 Entities whose targetname2, targetname3 or targetname4 matches trigger_random's target property are not taken into account.
 If trigger_random has target2, target3, target4, killtarget or killtarget2, those are treated like usual targets and are all fired each time trigger_random is used.
