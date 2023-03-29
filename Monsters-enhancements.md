@@ -1,0 +1,2 @@
+* A monster's targets were not taken into account if .target was not set. For example a monster could not ONLY killtarget something.
+* A patrolling monster reaching a path_corner now triggers this path_corner's targets, if any.
