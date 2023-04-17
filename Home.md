@@ -13,40 +13,6 @@ In addition to the three aforementioned signature mechanics, Re:Mobilize makes o
 # Getting started
 Provided with Re:Mobilize is a .fgd file called remobilize.fgd, which can be loaded by any popular level editing program such as TrenchBroom. These will load the entity definitions for all three of the new mechanics. Also provided is a .wad file called rm_mechanics.wad, which includes the standard textures used by the mechanics. Once these are loaded, you will have the necessary tools to start building maps with these new mechanics.
 
-# Showcase maps
-As of this time of writing, Re:Mobilize comes with 6 maps:
-
-## Concrete Substratum (rm_substratum)
-This close-quarters map by riktoi features several creative uses of the mechanics.
-
-![image](https://user-images.githubusercontent.com/8624534/199641664-e3b8ec5a-c8e6-4d12-83b4-4c0f6d1b08f0.png)
-
-## Examples (examples)
-A simply-textured map intended for level designers to study to learn how to effectively use the new mechanics in different situations.
-
-![image](https://user-images.githubusercontent.com/72394209/199231370-b3ef2f3d-9296-4460-a819-5d7c5fd11e9c.png)
-
-## Inventory (inventory)
-A map designed to demonstrate Inky's Puzzle Items HUD feature for use with progs_dump's custom keys.
-
-![image](https://user-images.githubusercontent.com/8624534/208552594-4d2ce910-bdfe-40ff-968c-4938b3b6ae70.png)
-
-
-## Settings (settings)
-A map designed to show how the different settings mentioned in the previous section affect the functionality of the mechanics.
-
-![image](https://user-images.githubusercontent.com/72394209/199231313-bc129ee9-2477-47aa-8e7b-b6a988de0694.png)
-
-## Ranger Dynamics (rm_dynamics)
-Intended to teach players how to use the new mechanics, showing off various ways in which they can be creatively utilized in level design.
-
-![image](https://user-images.githubusercontent.com/72394209/199231274-364e63f2-cb31-47b6-9cd7-a3eedc0f0b25.png)
-
-## Waterfront Citadel (rm_waterfront_a1)
-A challenging medieval map in which your wise usage of the mechanics can make the difference between life or death.
-
-![image](https://user-images.githubusercontent.com/8624534/208626385-1cff8108-b54c-4f51-9797-3cc65a9127c0.png)
-
 # Credits
 
 **id software** for Quake
