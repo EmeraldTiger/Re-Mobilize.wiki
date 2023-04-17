@@ -54,9 +54,12 @@ All other testers:
 
 * alexUnder
 * BloodShot
+* bmFbr
 * cityy
+* docjr5
 * Dooplon
 * DragonsForLunch
+* Fairweather
 * Heresy
 * iYago
 * Mazu
@@ -64,6 +67,7 @@ All other testers:
 * nickster
 * omni
 * plaw
+* PyroGXPilot
 * riktoi
 * Smilecythe
 * spootnik
