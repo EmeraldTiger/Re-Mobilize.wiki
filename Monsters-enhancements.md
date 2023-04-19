@@ -1,3 +1,3 @@
 * A monster's targets were not taken into account if .target was not set. For example a monster could not ONLY killtarget something.
 * A patrolling monster reaching a path_corner now triggers this path_corner's targets, if any.
-* While not mentioned in the FGD, all monsters now support the 'Turret Mode' spawnflag, including melee monsters. While that may sound like a nonsense since such monsters aren't able to move to the player to attack, they can still be useful for specific hacks, like targeting events upon sight.
+* While not mentioned in the FGD, all monsters now support the 'Turret Mode' spawnflag, including melee monsters. While that may sound like a nonsense since such monsters aren't able to move to the player to attack, they can still be useful for specific hacks, like targeting events upon sight, turning them into static motion sensors.
