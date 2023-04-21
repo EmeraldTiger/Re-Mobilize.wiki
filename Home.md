@@ -60,6 +60,7 @@ All other testers:
 * Dooplon
 * DragonsForLunch
 * Fairweather
+* Greenwood
 * Heresy
 * iYago
 * Mazu
