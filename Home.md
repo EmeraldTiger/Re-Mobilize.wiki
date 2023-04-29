@@ -33,6 +33,7 @@ Provided with Re:Mobilize is a .fgd file called remobilize.fgd, which can be loa
 
 Various sounds from freesounds.org, from the following people:
 
+* Absynthfactory
 * belanhud
 * damianminnie
 * DrMaysta
@@ -42,7 +43,9 @@ Various sounds from freesounds.org, from the following people:
 * florianreichelt
 * Imbumbec
 * knova
+* Matthew Goodheart
 * Native_Cell
+* newlocknew
 * Patchen
 * RHumphries
 * soundholder
