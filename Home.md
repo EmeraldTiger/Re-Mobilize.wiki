@@ -57,7 +57,7 @@ Music used in the maps:
 * Beneath the Frozen Moon: Morph Music by Immorpher
 * Concrete Substratum: Hydroscope by Gallery Six
 * Peak Memory Usage: Morph Music by Immorpher
-* Ranger Dynamics: The Fan Will Do the Breathing For You by Jake "The Voice" Parr
+* Ranger Dynamics: Clipgate Suplex by PoolboyQ
 * Swamps of Heretics: The Gatehouse by Kevin Schilder
 * The Yawning Temple: N/A
 * Urn: Urn by nickster/Jupiter Skydive
