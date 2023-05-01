@@ -14,6 +14,9 @@ Because the bounciness of trampolines is an inherent property of their material,
 
 <img src="https://user-images.githubusercontent.com/8624534/235544501-a45646e7-ba2a-4bbd-8316-bcb3623ca8ac.png" width="600">
 <img src="https://user-images.githubusercontent.com/8624534/235544498-1fefb076-e0f0-4fcb-830c-c8b83535349d.png" width="600">
+
+***
+
 The reverse can also be done to intentionally restrict where the player can move as the level progresses and force certain paths. Pictured above is <strong>nickster's</strong> <em>Urn</em>, where a trampoline that is initially fully usable is blocked off later on as the player presses a switch, forcing the player to use a pair of lightpanels instead to get across.
 
 # Disabling/Enabling Wiremeshes
