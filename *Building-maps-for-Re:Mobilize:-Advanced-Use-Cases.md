@@ -5,6 +5,9 @@ It is recommended you read about the [basic use considerations](https://github.c
 # Disabling/Enabling Trampolines
 <img src="https://user-images.githubusercontent.com/8624534/235543958-743958c0-0845-4511-950f-df72be1659d6.png" width="600">
 <img src="https://user-images.githubusercontent.com/8624534/235543954-3886921a-0d6a-4955-80f8-5e1daaab1169.png" width="600">
+
+***
+
 Because the bounciness of trampolines is an inherent property of their material, it makes no logical sense to directly turn them on/off like with lightpanels. However, if you need to prevent a trampoline from being used, you can easily do so with moving brushes, like func_doors, which are triggered to move in and out of place. In the above example, <strong>Tonhao's</strong> map <em>Peak Memory Usage</em> has a trampoline initially blocked off with a set of brushes protruding through the holes in the grating. The switch on the bottom left side retracts the brushes, granting access to the trampoline.
 
 ***
@@ -15,6 +18,8 @@ The reverse can also be done to intentionally restrict where the player can move
 
 # Disabling/Enabling Wiremeshes
 <img src="https://user-images.githubusercontent.com/8624534/235546800-e42cf051-09b4-4f08-b45d-48e33203e0a2.png" width="600">
+
+***
 
 In a very similar manner to trampolines, you can "disable" wiremeshes by blocking them off. In <strong>Tonhao's</strong> <em>Beneath the Frozen Moon</em>, spikes are used to block off the vines before they recede into the wall later as the player progresses.
 
