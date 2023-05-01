@@ -22,7 +22,7 @@ In a very similar manner to trampolines, you can "disable" wiremeshes by blockin
 <img src="https://user-images.githubusercontent.com/8624534/235547372-f42b938a-b497-4b3a-ae8c-32f9de30777c.png" width="600">
 <img src="https://user-images.githubusercontent.com/8624534/235547380-ba68e210-980c-4d4a-9796-204c20e3f9cf.png" width="600">
 
-# Timed Sequence Wiremeshes
+# Timed Waveform Wiremeshes
 <img src="https://user-images.githubusercontent.com/8624534/235547152-97882577-1544-4438-bc13-865609e099b2.png" width="600">
 <img src="https://user-images.githubusercontent.com/8624534/235547155-2ac211ae-48dc-4c40-a04a-fe5ae80417b2.png" width="600">
 
