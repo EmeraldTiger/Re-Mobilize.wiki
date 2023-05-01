@@ -1,0 +1,3 @@
+This page covers more advanced and/or unconventional uses of the Re:Mobilize mechanics. Many of these were discovered by various level designers working on the mod, and they often involve combining the mechanics with other entities to create interesting interactions or puzzles.
+
+It is recommended you read about the [basic use considerations](https://github.com/EmeraldTiger/Re-Mobilize/wiki/*Building-maps-for-Re:Mobilize:-design-considerations) for the three mechanics first. Also note that the following examples reference real use cases from the actual Re:Mobilize maps, so __spoilers ahead__!
