@@ -18,8 +18,10 @@ You may want to use a custom texture for the lightpanel, and that custom texture
 Caveat: this entity can be tweaked in various ways, from how it sounds to how it operates. We recommend keeping these settings at their defaults unless you have a good reason to change them, as the player will be expecting their normal functionality when they see them in most cases. For advanced mapping, more tricky topics are detailed at the bottom of this page...
 
 ### distance
-Specifies the distance the lightpanel tracer model shows up in from of the player (200 units default).
-Useful in case of aim-only use of a lightpanel in a cramped space.
+Specifies the minimum distance between the player and lightpanel for the tracer model to show up (300 units default). Useful to reduce the distance in cramped spaces (notably for aim-only lightpanels). Use in conjunction with lip.
+
+### lip
+Specifies how many units away from the player the tracer model shows up in front of them (200 units default). Likely needs to be adjusted when customizing distance to prevent the tracer from showing up behind the lightpanel and remaining unseen.
 
 ### mdl
 Specifies a custom model for the tracer. For best results, the custom model should be extremely thin, with the part of the mesh facing the player oriented towards the X-axis.
