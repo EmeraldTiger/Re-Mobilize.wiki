@@ -6,16 +6,10 @@ It is recommended you read about the [basic use considerations](https://github.c
 <img src="https://user-images.githubusercontent.com/8624534/235543958-743958c0-0845-4511-950f-df72be1659d6.png" width="600">
 <img src="https://user-images.githubusercontent.com/8624534/235543954-3886921a-0d6a-4955-80f8-5e1daaab1169.png" width="600">
 
-***
-
 Because the bounciness of trampolines is an inherent property of their material, it makes no logical sense to directly turn them on/off like with lightpanels. However, if you need to prevent a trampoline from being used, you can easily do so with moving brushes, like func_doors, which are triggered to move in and out of place. In the above example, <strong>Tonhao's</strong> map <em>Peak Memory Usage</em> has a trampoline initially blocked off with a set of brushes protruding through the holes in the grating. The switch on the bottom left side retracts the brushes, granting access to the trampoline.
-
-***
 
 <img src="https://user-images.githubusercontent.com/8624534/235544501-a45646e7-ba2a-4bbd-8316-bcb3623ca8ac.png" width="600">
 <img src="https://user-images.githubusercontent.com/8624534/235544498-1fefb076-e0f0-4fcb-830c-c8b83535349d.png" width="600">
-
-***
 
 The reverse can also be done to intentionally restrict where the player can move as the level progresses and force certain paths. Pictured above is <strong>nickster's</strong> <em>Urn</em>, where a trampoline that is initially fully usable is blocked off later on as the player presses a switch, forcing the player to use a pair of lightpanels instead to get across.
 
