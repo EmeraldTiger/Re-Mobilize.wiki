@@ -22,19 +22,35 @@ In a very similar manner to trampolines, you can "disable" wiremeshes by blockin
 <img src="https://user-images.githubusercontent.com/8624534/235547372-f42b938a-b497-4b3a-ae8c-32f9de30777c.png" width="600">
 <img src="https://user-images.githubusercontent.com/8624534/235547380-ba68e210-980c-4d4a-9796-204c20e3f9cf.png" width="600">
 
+trap_shooter entities work great with wiremeshes to create timed movement/platforming sections. Pictured above are <strong>riktoi's</strong> <em>Concrete Substratum</em> and <strong>Tonhao's</strong> <em>Peak Memory Usage</em>, both using laser shooters as obstacles to players traversing the wiremesh. Though not pictured, nail, rocket, and lightning shooters work just fine too. Grenades may be interesting in tight spaces where the bouncing of the projectile may pose a threat.
+
 # Timed Waveform Wiremeshes
 <img src="https://user-images.githubusercontent.com/8624534/235547152-97882577-1544-4438-bc13-865609e099b2.png" width="600">
 <img src="https://user-images.githubusercontent.com/8624534/235547155-2ac211ae-48dc-4c40-a04a-fe5ae80417b2.png" width="600">
 
+A significantly more involved setup involves creating a wiremesh that is blocked off periodically by a "wave" of blocking brushes following a regular pattern. In <strong>Tonhao's</strong> <em>Peak Memory Usage</em> and <em>Beneath the Frozen Moon</em>, this is used to create interesting obstacles that also look really cool. The player must carefully watch the waveform, and ideally latch on right after one wave passes, so the next wave is as far behind the player as possible, giving them the maximum amount of time to get to the other side.
+
+Either the speed at which the "wave" travels or the speed at which the player climbs across the wiremesh can be changed to fine-tune the difficulty of these sections. If the wave is faster than the player can climb the wiremesh, it should either be possible to get to the other side between two waves without being caught by either, or there should be "breather" platforms to temporarily land on as waves catch up to the player behind them.
+
 # One-Way Lighthook Trap
 <img src="https://user-images.githubusercontent.com/8624534/235547526-0d8828a5-001a-4684-9dbb-2ff4eb520a87.png" width="600">
 
+In <strong>riktoi's</strong> <em>Concrete Substratum</em>, there is a lightpanel directly above the player's head in a narrow water tube. Once the player reaches the top, they'll find a trapdoor closing off access to where they just came from - smack dab in the middle of a bunch of monsters (leading to the next section quite naturally).
+
 # Arena
 <img src="https://user-images.githubusercontent.com/8624534/235547566-aae0c579-a829-4aea-a269-0ebfc59c048e.png" width="600">
+
+Still in <strong>riktoi's</strong> <em>Concrete Substratum</em>, right after the lighthook trap, the player finds themselves in a large room with many monsters. Luckily, there is a Quad Damage to provide the player with a much better chance of survival. More interestingly, though, is that the various mechanics are found scattered throughout the room. While some lightpanels above are needed to access a switch, other lightpanels, as well as the wiremeshes/trampolines, are not strictly necessary for progression. However, you can use them to increase your mobility while fighting enemies and make yourself a more difficult target, something that those who have watched the trailer will probably remember towards the end. These action-packed sections demonstrate how the mechanics can be more than just a tool to get from point A to point B - they can be a useful asset for combat as well.
 
 # Severed Lighthook Trap
 <img src="https://user-images.githubusercontent.com/8624534/235547657-42fef79a-568e-4908-8e95-794eb0225697.png" width="600">
 <img src="https://user-images.githubusercontent.com/8624534/235547655-c7c46bff-265d-48fe-a6f5-4226f3903700.png" width="600">
 
+In <strong>EmeraldTiger's</strong> <em>Waterfront Citadel</em>, the player will come up to a room with a lightpanel in clear sight above a rather suspicious-looking floor. They'd be right to be wary, too, because part-way through the hook, a trap door cuts off the beam of light pulling the player while the floor beneath them recedes, plunging them into a watery pit filled with zombies! A great way to add tension for players, making them question their surroundings and forcing them into combat situations in creative ways.
+
 # Timed Lighthook
 <img src="https://user-images.githubusercontent.com/8624534/235547687-6c5a609f-027d-42ac-959e-170ff82530f6.png" width="600">
+
+Also in <strong>EmeraldTiger's</strong> <em>Waterfront Citadel</em>, there is a lightpanel that is triggered by a nearby switch - nothing too unusual, we've seen those before - but this one in particular is timed such that it is only active temporarily before shutting off again. It isn't difficult by any means to use; it is enabled long enough to allow the player to comfortably perform a hook swing to the vines on the other side.
+
+Why use such a setup then? By putting the lightpanel on a timer, it forces the player to use the hook from the location where they activated it. Had the panel stayed on permanently afterwards, the player could miss their swing, but still be able to reach the vines by hooking again from the water below, removing the need to actually perform the swing proper from the ledge. Timed lightpanels, then, help enforce the intent of the level designer when lighthooks are used and only one specific angle of approach is desired, since lightpanels are usable from any angle by virtue of their functionality.
