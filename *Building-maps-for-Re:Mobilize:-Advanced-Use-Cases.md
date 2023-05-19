@@ -16,8 +16,6 @@ The reverse can also be done to intentionally restrict where the player can move
 # Disabling/Enabling Wiremeshes
 <img src="https://user-images.githubusercontent.com/8624534/235546800-e42cf051-09b4-4f08-b45d-48e33203e0a2.png" width="600">
 
-***
-
 In a very similar manner to trampolines, you can "disable" wiremeshes by blocking them off. In <strong>Tonhao's</strong> <em>Beneath the Frozen Moon</em>, spikes are used to block off the vines before they recede into the wall later as the player progresses.
 
 # Shooter-Guarded Wiremeshes
