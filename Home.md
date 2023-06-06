@@ -54,10 +54,14 @@ Various sounds from freesounds.org, from the following people:
 * tramppa34
 
 Music used in the maps:
+* An Excursion to Carcosa: Morph Music by Immorpher
 * Beneath the Frozen Moon: Morph Music by Immorpher
 * Concrete Substratum: Hydroscope by Gallery Six
+* Directions: Morph Music by Immorpher
+* Echoes of Repercussion: N/A
 * Peak Memory Usage: Morph Music by Immorpher
 * Ranger Dynamics: Clipgate Suplex by PoolboyQ
+* RE:1M8: N/A
 * Swamps of Heretics: The Gatehouse by Kevin Schilder
 * The Yawning Temple: N/A
 * Urn: Urn by nickster/Jupiter Skydive
