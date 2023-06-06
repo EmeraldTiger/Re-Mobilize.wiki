@@ -62,6 +62,7 @@ Music used in the maps:
 * Peak Memory Usage: Morph Music by Immorpher
 * Ranger Dynamics: Clipgate Suplex by PoolboyQ
 * RE:1M8: N/A
+* Re:Mobilize HQ: Violent Fluid by Jake "The Voice" Parr
 * Swamps of Heretics: The Gatehouse by Kevin Schilder
 * The Yawning Temple: N/A
 * Urn: Urn by nickster/Jupiter Skydive
