@@ -54,3 +54,28 @@ In <strong>EmeraldTiger's</strong> <em>Waterfront Citadel</em>, the player will 
 Also in <strong>EmeraldTiger's</strong> <em>Waterfront Citadel</em>, there is a lightpanel that is triggered by a nearby switch - nothing too unusual, we've seen those before - but this one in particular is timed such that it is only active temporarily before shutting off again. It isn't difficult by any means to use; it is enabled long enough to allow the player to comfortably perform a hook swing to the vines on the other side.
 
 Why use such a setup then? By putting the lightpanel on a timer, it forces the player to use the hook from the location where they activated it. Had the panel stayed on permanently afterwards, the player could miss their swing, but still be able to reach the vines by hooking again from the water below, removing the need to actually perform the swing proper from the ledge. Timed lightpanels, then, help enforce the intent of the level designer when lighthooks are used and only one specific angle of approach is desired, since lightpanels are usable from any angle by virtue of their functionality.
+
+# Ceiling Buttons and Trampolines
+
+<img src="https://user-images.githubusercontent.com/8624534/244639252-c184bb7d-8583-4070-bc33-9e8a442f34c1.png" width="600">
+
+In <strong>spootnik's</strong> <em>RE:1M8</em>, a trampoline is placed in such a way that a player from above can fall onto it and hit a button on the ceiling. For this to work, the ceiling the button is attached to should be lower (height-wise) than the place the player initially falls from.
+
+# Shooting Puzzles with Mechanics
+
+<img src="https://user-images.githubusercontent.com/8624534/244643265-b68c43b0-5055-4dbb-8a25-ef01a74d92f9.png" width="600">
+
+<strong>iYago's</strong> <em>Echoes of Repercussion</em> features multiple sections in which the player must use the mechanics while also firing at shootable buttons. In the above-pictured puzzle, the player must fire at switches on the wall to retract barriers between the columns, which allows the player to get to the key on the other side via trampoline without hitting their head.
+
+# Shooters Aiming at Lightpanels
+
+<img src="https://user-images.githubusercontent.com/8624534/244644987-9b9fc1ed-086c-40fe-9c58-422ed8b79777.png" width="600">
+<img src="https://user-images.githubusercontent.com/8624534/244645064-8104a835-04c3-4e6b-8d97-ce75a08fa038.png" width="600">
+
+The aim-only spawnflag of func_hooks can be leveraged to make use of their aiming mechanics in alternative ways. In <strong>Inky's</strong> <em>An Excursion to Carcosa</em>, this is done to allow the player to aim at a breakable window when using a turret.
+
+# "3D" Wiremeshes
+
+<img src="https://user-images.githubusercontent.com/8624534/244647270-3a789896-591d-42e0-9497-e8a73bc1b556.png" width="600">
+
+Technically, wiremeshes are a 3D volume that can be moved inside of freely in all directions. In their intended usage, the brush is made intentionally thin to give the impression of walking on walls or ceilings. However, you can make more voluminous "wiremeshes" that act very similar to free-standing liquids. Here, in <strong>Inky's</strong> <em>An Excursion to Carcosa</em>, the glowing white column is encompassed by a thick trigger_wiremesh volume.
