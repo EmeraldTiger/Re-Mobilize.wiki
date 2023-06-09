@@ -68,6 +68,9 @@ Music used in the maps:
 * Urn: Urn by nickster/Jupiter Skydive
 * Waterfront Citadel: Filthy Memories by dumptruck_ds
 
+Textures Used:
+* Re:Mobilize HQ: Tech Trimsheets by Makkon
+
 All other testers:
 
 * alexUnder
@@ -81,6 +84,7 @@ All other testers:
 * Greenwood
 * Heresy
 * iYago
+* Makkon
 * Mazu
 * MittensForKittens
 * nickster
