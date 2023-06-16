@@ -10,7 +10,30 @@ But above all, Re:Mobilize's signature features are three new movement-based mec
 
 In addition to the three aforementioned signature mechanics, Re:Mobilize makes one adjustment to standard Quake gameplay: Players will continue to take fall damage from extended heights, as with the regular game; however, if a fall would otherwise result in the player's death, the player will be left with 1 health instead. As a result, players can never die as a result of falls. This relatively minor change to gameplay was purposefully implemented to allow for large jumps in maps involving trampolines or lighthooks, which may unavoidably result in the player taking damage. Without this change to fall mechanics, a player with 5 or less health could find themselves in a situation where it would be impossible to progress, as doing so would require taking fatal damage.
 
-# Getting started
+# How to play/install
+Re:Mobilize requires a full (non-demo), legally purchased copy of Quake® to run. You can buy Quake through one of the following platforms:
+* [Steam](https://store.steampowered.com/app/2310/Quake/)
+* [GOG](https://www.gog.com/en/game/quake_the_offering)
+
+Additionally, Re:Mobilize requires a modern source port/engine that extends the original game's limits. Some of the maps shipped with Re:Mobilize may exceed the original 8192-unit size maximum in the original DOS release, WinQuake, and GLQuake. Furthermore, the nature of Re:Mobilize's gameplay means the player will be required to look directly or nearly directly upwards at some points (particularly when navigating using lighthooks). The original DOS release, WinQuake, and GLQuake do not support full pitch freedom, whereas most modern source ports do.
+
+We recommend one of the following:
+* Ironwail
+* vkQuake
+* Quakespasm
+* FTE
+
+Use other source ports at your own discretion. In particular, avoid the Kex (rerelease) engine, as there is a nasty bug that causes lighthooks to crash the game after loading a map a second time in the engine.
+
+Unzip the folder "rm1.0" into your main Quake folder (the one where your executable is located). Make a shortcut of your main Quake source port's executable ("ironwail.exe" for Ironwail, for example), right click on it and open its properties. In the "target" box, append the following to the end of the executable path:
+
+`-game rm1.0`
+
+You might also wish to rename the shortcut to "remobilize", "rm", or similar.
+
+When you run the game through the shortcut you made it should automatically load the Re:Mobilize mod.
+
+# How to make maps
 Provided with Re:Mobilize is a .fgd file called remobilize.fgd, which can be loaded by any popular level editing program such as TrenchBroom. These will load the entity definitions for all three of the new mechanics. Also provided is a .wad file called rm_mechanics.wad, which includes the standard textures used by the mechanics. Once these are loaded, you will have the necessary tools to start building maps with these new mechanics.
 
 # Credits
