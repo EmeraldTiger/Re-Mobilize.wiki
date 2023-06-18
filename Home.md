@@ -33,6 +33,14 @@ You might also wish to rename the shortcut to "remobilize", "rm", or similar.
 
 When you run the game through the shortcut you made it should automatically load the Re:Mobilize mod.
 
+NOTE:
+
+The lighthook is bound to mouse2 by default, however you can change this binding to something else if you wish. To do this, type in the following in the console:
+
+`bind +hook X`
+
+Where X is the desired key (e.g. A, B, C, mouse2, mouse3, etc.)
+
 # How to make maps
 Provided with Re:Mobilize is a .fgd file called remobilize.fgd, which can be loaded by any popular level editing program such as TrenchBroom. These will load the entity definitions for all three of the new mechanics. Also provided is a .wad file called rm_mechanics.wad, which includes the standard textures used by the mechanics. Once these are loaded, you will have the necessary tools to start building maps with these new mechanics.
 
