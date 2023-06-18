@@ -6,6 +6,14 @@ These glowing panels have a distinctive pattern. In base-themed maps they look l
 
 Lightpanels can also be used with advanced setups drastically changing their behavior and bringing some brand new gameplay flavors! (see at the bottom of this page).
 
+NOTE:
+
+The lighthook is bound to mouse2 by default, however you can change this binding to something else if you wish. To do this, type in the following in the console:
+
+`bind +hook X`
+
+Where X is the desired key (e.g. A, B, C, mouse2, mouse3, etc.)
+
 # How to create a lightpanel
 
 ![image](https://user-images.githubusercontent.com/72394209/199228751-deaadb65-b9f4-48c3-8eb5-c3be8eaf1904.png)
