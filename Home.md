@@ -37,7 +37,7 @@ NOTE:
 
 The lighthook is bound to mouse2 by default, however you can change this binding to something else if you wish. To do this, type in the following in the console:
 
-`bind +hook X`
+`bind X +hook`
 
 Where X is the desired key (e.g. A, B, C, mouse2, mouse3, etc.)
 
