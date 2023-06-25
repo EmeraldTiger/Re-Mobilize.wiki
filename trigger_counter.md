@@ -23,7 +23,7 @@ This nicety is hard-coded in Re:Mobilize for buttons only. There is no similar n
 
 Nota bene (3): although this page elaborates on counters being targeted by buttons since it's a classic and easy-to-figure-out setup, you can have any type of entity targeting the counter and being given an .aflag value. Not all the entities targeting the counter must be of the same type, by the way.
 
-Nota bene (4): usually you'll want the player to be able to figure out the right sequence eventually, and give them as many attempts as necessary. That's with that in mind that buttons are automatically returned in awaiting state after a failed attempt. But if instead of buttons you target the counter with monsters, they'll call it upon death. And since they can die only once there will be no second chance if they don't die in the expected order. So keep away from such nonsensical setups.
+Nota bene (4): usually you'll want the player to be able to figure out the right sequence eventually, and give them as many attempts as necessary. That's with that in mind that buttons are automatically returned in awaiting state after a failed attempt. But if instead of buttons you target the counter with monsters, they'll call it upon death. And since they can die only once there will be no second chance if they don't die in the expected order, which at worst might result in the player being softlocked. So keep away from such nonsensical setups.
 
 ## New properties
 trigger_counter supports the following new properties:
