@@ -14,7 +14,7 @@ Example (again with buttons A, B and C):
 * B.aflag is set to 1
 * C.aflag is set to 3
 
-Then trigger_counter N validates the sequence only if the buttons are pressed in the correct order B, then A then C. Any order order will fail.
+Then trigger_counter N validates the sequence only if the buttons are pressed in the correct order B, then A then C. Any other order will fail.
 
 Nota bene (1): If none of the entities targeting trigger_counter has an .aflag set, then the behavior is the vanilla one (unordered counter).
 
