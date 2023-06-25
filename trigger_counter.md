@@ -19,7 +19,7 @@ Then trigger_counter N validates the sequence only if the buttons are pressed in
 Nota bene (1): If none of the entities targeting trigger_counter has an .aflag set, then the behavior is the vanilla one (unordered counter).
 
 Nota bene (2): if the buttons are pressed in a wrong order, although they're set to wait|-1 (see above), they are automatically returned to initial state, ready for a new attempt. As soon as the sequence is correctly completed, the trigger_counter's targets are fired and the buttons don't return anymore, as usual.  
-This nicety is hard-coded in Re:Mobilize for buttons only. There is no similar native bahavior for other kinds of entities.
+This nicety is hard-coded in Re:Mobilize for buttons only. There is no similar native bahavior for other kinds of triggering entities.
 
 Nota bene (3): although this page elaborates on counters being targeted by buttons since it's a classic and easy-to-figure-out setup, you can have any type of entity targeting the counter and being given an .aflag value. Not all the entities targeting the counter must be of the same type, by the way.
 
