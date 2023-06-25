@@ -28,13 +28,13 @@ Nota bene (4): usually you'll want the player to be able to figure out the right
 ## New properties
 trigger_counter supports the following new properties:
 
-| Property    | Description                                                  | Ordered |
+| Property    | Description                                                  | Ordered only |
 | ----------- | ------------------------------------------------------------ | :-----: |
 | message     | Message when sequence completed                              |    N    |
 | message2    | Message when sequence completed in the wrong order           |    Y    |
 | pain_target | Target(s) to fire when sequence completed in the wrong order |    Y    |
 
-Note: the "Ordered" column tells whether the property is specific to ordered counters only.
+Note: the "Ordered only" column tells whether the property is specific to ordered counters only.
 
 ## Partial order
 If some (but not all) of the entities calling trigger_counter have an .aflag set, then the order is checked only for those.  
