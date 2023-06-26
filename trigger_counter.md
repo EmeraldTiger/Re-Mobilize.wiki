@@ -36,6 +36,14 @@ trigger_counter supports the following new properties:
 
 Note: the "Ordered only" column tells whether the property is specific to ordered counters only.
 
+## Design considerations
+The ordered counters are meant for small puzzles like a "door code" puzzle where the player has to hit a series of buttons in a specific order. The player may try several times and the buttons are automatically reset when they hit the wrong sequence. No limitation should be set on the number of attempts required to find the right sequence.  
+It is recommended to give the player a hint somewhere, so that the puzzle doesn't feel totally random. Yet, in case of the player not being able to find or understand the hint, they should not be softlocked: the right sequence should be findable anyway, just by trying all the combinations. That means the number of combinations must stay reasonable: either 3 or 4 buttons is what works at best (respectively 6 and 24 possible combinations). Less would be uninteresting and likely not worth an ordered sequence, more would be far too many possibilities (120 for 5 buttons, 720 for 6 buttons, etc.)
+
+In case of a wrong sequence, nothing will arguably happen (except maybe a "wrong" sound or red flashing light to stress the failure), but you can as well opt for a more sadistic setup with a monster teleporting in as a punishment, or a laser ray frying the player's ass, etc.
+
+Anyway try to find the right balance, so that the puzzle is interesting, rewards the careful players by giving them a hint, but also allows the less careful players to figure out the solution within a reasonable amount of attempts.
+
 ## Partial order
 If some (but not all) of the entities calling trigger_counter have an .aflag set, then the order is checked only for those.  
 Ex. B.aflag is 2; A & C's aflag is unset.   
