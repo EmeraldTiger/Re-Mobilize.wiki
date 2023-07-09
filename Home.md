@@ -23,7 +23,7 @@ We recommend one of the following:
 * Quakespasm
 * FTE
 
-Use other source ports at your own discretion. In particular, avoid the Kex (rerelease) engine, as there is a nasty bug that causes lighthooks to crash the game after loading a map a second time in the engine.
+Use other source ports at your own discretion.
 
 Unzip the folder "rm1.0" into your main Quake folder (the one where your executable is located). Make a shortcut of your main Quake source port's executable ("ironwail.exe" for Ironwail, for example), right click on it and open its properties. In the "target" box, append the following to the end of the executable path:
 
