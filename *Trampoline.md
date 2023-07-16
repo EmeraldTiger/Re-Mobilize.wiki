@@ -18,7 +18,7 @@ Likewise, grenades are also affected by trampolines:
 
 ![image](https://user-images.githubusercontent.com/72394209/199228643-1934fb36-6269-4df2-9124-45ababe4ed14.png)
 
-The trampoline is composed of two parts: a trigger brush called trigger_trampoline, and a func_wall using any texture prefixed with {lattice from the rm_mechanics wad; the trigger brush provides the actual functionality, while the func_wall is for visual presentation. Use brushes with skip on all sides except the top which uses the {lattice-prefixed texture, and turn it into a func_wall brush to enable transparency. Afterwards, create trigger_trampoline brushes that encompass the floorspace of the func_wall you just created, but which extend out about 32 units from the top surface of the func_wall. The additional height here may cause the trigger_trampoline brush to be slightly taller than the floor around it. This is necessary as due to the way movement calculations are done in Quake, it is possible for a trampoline not to launch the player if the brush is too thin. 32 units above the actual trampoline surface is enough to prevent this bug from happening, while also still appearing correct - if the brush is too tall then the player will clearly appear to be bouncing in mid-air, but at a moderately short height, this will not be noticeable. You may also want to make the outer perimeter of the trigger_trampoline brush not entirely cover the func_wall, but leave a 16-unit clearance on all sides, as if it is all the way out then players might end up bouncing on the very edges next to the trampoline, rather than the trampoline itself.
+The trampoline is composed of two parts: a trigger brush called trigger_trampoline, and a func_wall using any texture prefixed with {lattice from the rm_mechanics wad; the trigger brush provides the actual functionality, while the func_wall is for visual presentation. Use brushes with skip on all sides except the top which uses the {lattice-prefixed texture, and turn it into a func_wall brush to enable transparency. Afterwards, create trigger_trampoline brushes that encompass the floorspace of the func_wall you just created.
 
 By adjusting a trampoline's speed property, you tell which is the minimum absolute vertical speed (integer > 0) required by anything falling down on the trampoline to actually bounce (applies to player, monsters and grenades only). Below this value, the fallee lands normally without bouncing as on any regular floor (but takes no fall damage, if a player). You can set up a trampoline to never bounce by setting speed to -1. Only the "cushion effect" will then apply (the fact that the player landing on a trampoline never takes fall damage).
 
@@ -48,14 +48,20 @@ Specifies a sound to play when the player bounces on the trampoline. Default is 
 5. Flesh
 
 ### spawnflags
-The "Angled" spawnflag, if enabled, overrides the default upwards orientation used by trampolines; instead, the game will trace a line from the origin of the entity that hit the trampoline downwards to the surface below. The angle at which the bouncing entity will travel will be based on the surface normal returned from this trace. This means that, if the trigger_trampoline brush is situated above an angled solid brush, the player will bounce off of it as they'd expect to, instead of directly upwards. This enables the creation of sloped/angled trampolines, but does **not** allow for wall or ceiling trampolines (a feature that will not be implemented due to potential confusion with wiremeshes), due to the downwards trace test, which would run parallel to a wall or away from the ceiling.
 
-Due to engine limitations, non-axial trampolines - ones made of non-cubic brushes and/or ones rotated at angles that are not multiples of 90 - will not behave as expected; instead, a bounding box will be created to surround the extents of the brush. To create an angled trampoline, you'll need to use multiple separate trigger_trampoline brushes assembled in a staircase pattern, which closely approximate the shape/angle of the brush. As these are nonsolid, they'll be ignored by the downward trace.
+Both of these spawnflags are courtesy of **bmFbr**, who reworked the trampoline code in version 1.1.
+
+The "bounce on touch" spawnflag makes entities bounce on top of the trigger instead of towards the face below, good for irregular surfaces.
+
+The "disable bounds check" spawnflag changes the bounding box calculations in events where trampoline triggers are over clip brushes and normal solid traces cannot be performed. The code should automatically detect such cases but the spawnflag is available to enforce it just in case.
 
 ### speed
 Specifies which is the minimum absolute vertical speed (integer > 0) required by anything falling down on the trampoline to actually bounce (applies to player, monsters and grenades only). Below this value, the fallee lands normally without bouncing as on any regular floor (but takes no fall damage, if a player).
 
 Give it the special -1 value to inhibit the bounce behavior. Only the "cushion effect" will then apply (the fact that the player landing on a trampoline never takes fall damage).
+
+### punchangle
+Contributed by **bmFbr**, the punchangle property is a new field that lets you force a certain angle to make the player bounce towards, overriding the default trajectory determined by the downwards trace. If unset, entities bounce in the direction of the face they hit, or straight upwards if the 'bounce on touch' flag is set. It's recommended to keep the yaw angle close to 90 for a more effective bouncing.
 
 # Events support
 It is possible to give a trampoline targets by setting the usual target to target4 and/or killtarget(2) properties.
