@@ -99,10 +99,10 @@ Various sounds from freesounds.org, from the following people:
 * tramppa34
 
 Music used in the maps:
-* An Excursion to Carcosa: Morph Music by Immorpher
+* An Excursion to Carcosa: "Deeper Outside, pt 1" by Verbum Mentis
 * Beneath the Frozen Moon: Morph Music by Immorpher
 * Concrete Substratum: Hydroscope by Gallery Six
-* Directions: Morph Music by Immorpher
+* Directions: "Haunted Caverns" by Brian Estes (Arondight Studios)
 * Echoes of Repercussion: N/A
 * Peak Memory Usage: Morph Music by Immorpher
 * Ranger Dynamics: Clipgate Suplex by PoolboyQ
