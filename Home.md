@@ -13,6 +13,7 @@ In addition to the three aforementioned signature mechanics, Re:Mobilize makes o
 List of maps with authors:
 
 * An Excursion to Carcosa (rm_carcosa) by Inky
+* Directions (rm_directions) by Inky
 * Beneath the Frozen Moon (rm_moon) by Tonhao
 * Concrete Substratum (rm_substratum) by riktoi
 * Echoes of Repercussion (rm_echoes) by iYago
