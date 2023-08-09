@@ -10,6 +10,20 @@ But above all, Re:Mobilize's signature features are three new movement-based mec
 
 In addition to the three aforementioned signature mechanics, Re:Mobilize makes one adjustment to standard Quake gameplay: Players will continue to take fall damage from extended heights, as with the regular game; however, if a fall would otherwise result in the player's death, the player will be left with 1 health instead. As a result, players can never die as a result of falls. This relatively minor change to gameplay was purposefully implemented to allow for large jumps in maps involving trampolines or lighthooks, which may unavoidably result in the player taking damage. Without this change to fall mechanics, a player with 5 or less health could find themselves in a situation where it would be impossible to progress, as doing so would require taking fatal damage.
 
+List of maps with authors:
+
+* An Excursion to Carcosa (rm_carcosa) by Inky
+* Beneath the Frozen Moon (rm_moon) by Tonhao
+* Concrete Substratum (rm_substratum) by riktoi
+* Echoes of Repercussion (rm_echoes) by iYago
+* Peak Memory Usage (rm_peak) by Tonhao
+* Ranger Dynamics (rm_dynamics) by EmeraldTiger
+* RE:1M8 (rm_re1m8) by spootnik
+* Swamps of Heretics (rm_heretics) by Heresy
+* The Yawning Temple (rm_yawning) by DragonsForLunch
+* Urn (rm_urn) by nickster
+* Waterfront Citadel (rm_waterfront) by EmeraldTiger
+
 # How to play/install
 Re:Mobilize requires a full (non-demo), legally purchased copy of Quake® to run. You can buy Quake through one of the following platforms:
 * [Steam](https://store.steampowered.com/app/2310/Quake/)
