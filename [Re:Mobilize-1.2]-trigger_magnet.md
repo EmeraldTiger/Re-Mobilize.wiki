@@ -1,0 +1,21 @@
+A brush entity introduced in Re:Mobilize 1.2, trigger_magnet allows you to create specialized areas in which a constant force is applied to the player and other applicable entities while inside its boundaries. This has several use cases:
+
+* As implied by the entity's name, this can be used for magnet-like objects or surfaces, useful in industrial/tech settings where large metal objects are being moved around.
+
+* Rotating fans. Previously, these entities would use trigger_push, which resulted in an abrupt change in velocity upon entering and which would remain constant upon the entire journey. With trigger_magnet, the force tapers with distance, resulting in a much-more natural looking result compared to the old method.
+
+* Localized antigravity areas. Trigger_setgravity would have been used to accomplish this task in the past, but trigger_magnet can affect more than just players and monsters (see below), has more flexible settings, and avoids the problems with touching brushes that are cautioned against with trigger_setgravity in the pd3 manual.
+
+* Traps such as black holes, sucking fans, or space/air vacuums.
+
+Trigger_magnet requires a target in order to function, and it should be an info_notnull entity. The target defines the point from which the force originates. As soon as an applicable entity enters inside of the trigger_magnet's volume, they become subject to the forces relative to their position in relation to the target. By default, trigger_magnet is point-based, meaning the force originates from an infinitesimally small point in space in all directions. "impulse" sets the amount of force to apply. For point magnets, positive values repulse, negative values attract.
+
+Magnets affect players, monsters (unless the "no monsters" spawnflag is set), weapon projectiles, and item pickups. Hitscan weapons like the shotguns or the thunderbolt are unaffected.
+
+Magnets can also be planar, meaning the force originates from an infinitely large, invisible plane rather than a point. In this case, both "mangle" and "target" must be set. "Mangle" defines the orientation of the plane, i.e. which direction to apply the force. "target" no longer defines a singular point from where the force originates, but rather is a reference point that should be coplanar with the origin plane. Furthermore, since the force's direction is explicitly specified, force does not need to be negative for attractive planar magnets; simply specify a mangle that pulls the player towards the plane.
+
+By default, magnets apply their force quadratically; as the player gets closer, the force exerted upon the player increases. By setting the "linear" spawnflag, the force will be applied at a constant rate regardless of distance.
+
+The "killradius" option lets you specify a radius around this entity in which any other entities that are less than (killradius) units away are killed/deleted.
+
+Attractors should be used with caution as they can softlock the player if they have no way to escape. Visible, activated lighthook panels are good for escaping attractors as hooking completely overrides the magnet's pull. Alternatively, you can remove the mathematical singularity by adding a constant ''dampening'' value via the 'wait' key, and set it high enough so that the player can reasonably escape the pull with just standard walking speed. Or just kill them once they reach the center with "killradius".
