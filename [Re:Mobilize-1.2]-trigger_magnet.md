@@ -4,7 +4,7 @@ A brush entity introduced in Re:Mobilize 1.2, trigger_magnet allows you to creat
 
 * Rotating fans. Previously, these entities would use trigger_push, which resulted in an abrupt change in velocity upon entering and which would remain constant upon the entire journey. With trigger_magnet, the force tapers with distance, resulting in a much-more natural looking result compared to the old method.
 
-* Localized antigravity areas. Trigger_setgravity would have been used to accomplish this task in the past, but trigger_magnet can affect more than just players and monsters (see below), has more flexible settings, and avoids the problems with touching brushes that are cautioned against with trigger_setgravity in the pd3 manual.
+* Localized antigravity areas. Trigger_setgravity would have been used to accomplish this task in the past, but trigger_magnet can affect more than just players and monsters (see below) and has more flexible settings. It also avoids the problems with touching brushes that are cautioned against with trigger_setgravity in the pd3 manual, because the force is applied in real-time while inside the brush, as opposed to changing a value only upon transition into the brush.
 
 * Traps such as black holes, sucking fans, or space/air vacuums.
 
