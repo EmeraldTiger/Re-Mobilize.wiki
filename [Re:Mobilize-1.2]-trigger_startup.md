@@ -1,0 +1,3 @@
+A point entity that immediately fires its targets upon map load. For level designers who have mapped for Quake 2, this is essentially identical in function to that game's _trigger_always_ entity.
+
+This entity removes the need to encase an info_player_start entity in a trigger brush to fire targets when the player spawns in, as would be needed prior to this entity's addition. It also means that if you need to move the info_player_start somewhere else in the map for testing purposes, you don't have to also move a trigger brush with it, which could be easy to forget if you have trigger brushes filtered off in the map editor view.
