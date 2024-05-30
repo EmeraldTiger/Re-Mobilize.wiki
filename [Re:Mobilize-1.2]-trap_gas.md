@@ -1,0 +1,1 @@
+Inspired by _Arcane Dimension's_ similar entities, these continuously spew either fire (style=1) or hot steam (style=2) with adjustable spread, speed, and damage. The direction of the gas can also be modified via the mangle key.
