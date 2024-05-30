@@ -1,0 +1,3 @@
+Based on the buzzsaws from _Dissolution of Eternity_, with some minor visual improvements (smoother rotations and movements compared to the jittery DoE versions) as seen in _Arcane Dimensions_.
+
+Like func_trains, you need to specify where it goes via path_corner entities. Due to limitations of the Quake engine, rotated blades will still react to the player touching them according to their bounding box rather than their orientation, so buzzsaws should always move in orthogonal directions (in other words, no diagonally-moving sawblades, unfortunately). You can set the speed of the buzzsaw via the speed key, and the damage it inflicts upon touch via dmg. It can also be enabled/disabled via triggers.
