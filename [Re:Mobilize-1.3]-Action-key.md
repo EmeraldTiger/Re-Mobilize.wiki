@@ -25,3 +25,7 @@ The feature is defined on a per-entity basis and is totally optional. So you can
 The action key is the `ENTER` key by default.
 You can customize it and bind any key you like (e.g. `A`) by typing the following command in the console:
 `BIND A "IMPULSE 14"`
+
+# Advanced customization of the proximity detection sphere
+An actionable entity has to be touched by the player so that it can detect the pressing of the action key. But if the entity is exceptionally large, even if it's touched its mins coordinates might still be pretty far away from the player entity's origin: so far away that the game engine is lured into believing that the touching isn't occurring, and the action key isn't taken into account. It can happen with very tall doors.
+The default max distance at which the engine looks for touching entities is 260 units around the player's origin. The radius of this proximity detection sphere can be overriden by the integer value set in the worldspan's `actionable` value.
