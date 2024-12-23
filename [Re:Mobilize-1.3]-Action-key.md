@@ -18,6 +18,7 @@ From Re:Mobilize ver 1.3, you can set the new `actionable` property to any non-z
 The feature is defined on a per-entity basis and is totally optional. So you can turn all entities of the classnames above to actionable in your map, or only this or that classname, or only this or that specific entity, or no entity at all.
 
 # Important notes about gameplay
+* It is strongly advised that you set up a way to teach the player about the action key as it's no standard Quake gameplay. Actionable setpieces should be signposted so that the player knows what to do when they encounter one.
 * For the action key to be taken into account by an actionable entity, the player must be touching it; the action key doesn't operate from distance. It is therefore harder to open an actionable door while keeping the player's momentum and speed during an intense fight; actionable doors may make the action more intense and risky for that reason… or safer if the door hides monster reinforcements!
 * When they don't require a key, actionable doors keep being openable by monsters upon approach (contrary to the player who must touch them and hit the action key), which gives the baddies a slight gameplay advantage.
 
