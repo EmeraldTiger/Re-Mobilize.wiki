@@ -15,7 +15,7 @@ Re:Mobilize re-enables the Doom way for the following entities:
 * trigger_usekey
 
 From Re:Mobilize ver 1.3, you can set the new `actionable` property to any non-zero value on these entities to make them actionable. An actionable entity behaves as normal, except it first requires the player to hit the action key to perform its duty.
-The feature is defined on a per-entity basis and is totally optional. So you can turn all entities of the classnames above to actionable in your map, or only this or that classname, or only this or that specific entity, or no entity at all.
+The feature is defined on a per-entity basis and is totally optional. So you can turn all entities of the classnames above to actionable in your map, or only this or that classname, or only this or that specific entity, or no entity at all (default).
 
 # Important notes about gameplay
 * It is strongly advised that you set up a way to teach the player about the action key as it's no standard Quake gameplay. Actionable setpieces should be signposted so that the player knows what to do when they encounter one.
