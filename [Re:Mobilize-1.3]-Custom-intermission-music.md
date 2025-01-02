@@ -1,0 +1,2 @@
+Set the `.sounds` property of trigger_changelevel to an integer value representing the desired track number (same rules as `.sounds` in worldspan).
+If not set, the usual default track is played (track #3).
