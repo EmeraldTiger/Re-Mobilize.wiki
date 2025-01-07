@@ -5,7 +5,7 @@ Last but not least: its implementation is hacky!
 
 Indeed, instead of actually "toggling", what it really does is teleporting itself out of the maps boundaries by applying a huge offset to its origin (by 8000 units in each coordinate).
 
-The new capabilities brought by Re:Mobilize take advantage of this hacky implementation to push things even farther on the hack way!
+The new capabilities brought by Re:Mobilize take advantage of this hacky implementation to push things even farther on the hacky way!
 
 # Group toggling
 func_togglewall now supports the `.target`, `.target2`, `.target3` and `.target4` properties.
