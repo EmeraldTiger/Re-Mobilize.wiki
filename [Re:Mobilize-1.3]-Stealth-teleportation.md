@@ -11,7 +11,9 @@ For the illusion to be convincing, not only the starting and destination rooms m
 The player will thus leave/enter at the same place before/after relatively to the teleporter and destination entity.
 
 
-The targeted entity should of course not be solid to avoid collision at destination. A trigger does the trick (you don't need it to do anything else than being there). ⚠ A trigger_multiple does the job just fine; on the other hand, trigger_once removes itself after the first time so the teleportation may occur only once, or even never if the player happens to touch it even before it has occured!
+The targeted entity should of course not be solid to avoid collision at destination. A trigger does the trick (you don't need it to do anything else than being there).
+
+⚠ A trigger_multiple does the job just fine; on the other hand, trigger_once removes itself after the first time so the teleportation may occur only once… or never if the player happens to touch it before any teleportation has occured.
 
 # Telefragging
 Telefragging still occurs for mere safety reasons, but if anything would be telefragged the illusion would vanish, so better make sure the destination area is clear.
