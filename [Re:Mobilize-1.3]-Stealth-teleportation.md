@@ -33,4 +33,4 @@ This is the test map used to check the feature. There are two identical rooms si
 
 There are two teleporters: one forward to the "after" room, the other backward to the initial room. Each targets a trigger_multiple which does nothing by itself and simply acts as a target. Its main characteritics consists in occupying the exact same place & volume relatively as the trigger_teleport which targets it.
 
-The explobox and light are there to give smalt bits of character to the room but are not part of the teleportation system, of course. Yet, as a nice touch, if any of the exploboxes is destoyed its counterpart is killtargeted, thus ensuring the illusion is maintained.
+The explobox and light are there to give small bits of character to the room but are not part of the teleportation system, of course. Yet, as a nice touch, if any of the exploboxes is destoyed its counterpart is killtargeted, thus ensuring the illusion is maintained.
