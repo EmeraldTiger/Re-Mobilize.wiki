@@ -23,7 +23,7 @@ Only the player is teleported, so beware of any non-static entity which might be
 
 It is especially problematic with monsters, projectiles or particles whose moves can't be controlled. So better be sure no stealth teleportation might occur in a place where such things can be.
 
-Also pay attention at pickups: if the player grabs one in one of the rooms, it should show up anymore in the other one (see sample map below).
+Also pay attention at pickups: if the player grabs one in one of the rooms, it should not show up anymore in the other one (see sample map below).
 
 # Sample setup
 
