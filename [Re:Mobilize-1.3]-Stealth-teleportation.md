@@ -1,23 +1,27 @@
+# Description
+If a trigger_teleport targets a brush entity instead of a point entity as usual, then the teleportation automatically occurs in stealth mode, ignoring most of the usual teleportaion shennanigans:
+* no particle fog at origin or destination
+* no change in the player's facing angle & velocity
 
-		//If the destination is not a point entity as usual but a brush entity, then the teleportation automatically occurs in stealth mode,
-		//ignoring most of the usual teleportaion shennanigans:
-		//- no particle fog at origin or destination
-		//- no change in the player's facing angle & velocity
-		
-		//NB: If the destination entity is a trigger_once, it removes itself after the first time so the teleportation may occur only once,
-		//or even never if the player happens to touch it even before it has occured!
+The intended use case is for teleporting the player from a starting room to a carbon copy destination room looking exactly the same,  without realizing.
 
-		//The destination point is located at the exact same distance from the destination's center of gravity as the distance between the player and teleporter's center of gravity when they touch it
-		//so that player is relatively at the same place before/after regarding the teleporter/destination entity
-		vector destpoint = (t.absmax+t.absmin)*0.5 + other.origin - (self.absmax+self.absmin)*0.5;
+# Destination entity requirements
+For the illusion to be convincing, not only the starting and destination rooms must be identical, but the target entity must occupy the exact same space at the remote location (same place and dimensions as the trigger_teleport in the starting room).
 
-		//Telefragging still occurs for mere safety reasons, but if anything would be telefragging the illusion would vanish, so better make sure the destination area is safe.
-		spawn_tdeath(destpoint, other);
-		
-		// move the player and lock him down for a little while
-		if (!other.health)
-		{
-			other.origin = destpoint;
-			other.velocity = (v_forward * other.velocity_x) + (v_forward * other.velocity_y);
-			return;
-		}
+The player will thus leave/enter at the same place before/after relatively to the teleporter and destination entity.
+
+
+The targeted entity should of course not be solid to avoid collision at destination. A trigger does the trick (you don't need it to do anything else than being there). ⚠ A trigger_multiple does the job just fine; on the other hand, trigger_once removes itself after the first time so the teleportation may occur only once, or even never if the player happens to touch it even before it has occured!
+
+# Telefragging
+Telefragging still occurs for mere safety reasons, but if anything would be telefragged the illusion would vanish, so better make sure the destination area is clear.
+
+# Sample setup
+
+![image](https://github.com/user-attachments/assets/6fba8574-3aa3-4054-b8db-ee82c4c8c2a6)
+
+This is the test map used to check the feature. There are two identical rooms side-by-side (in-between separation wall hidden for the clarity of the screenshot) at the exception of a written mural telling the player in which room they are (that's for testing, in real life any clue the place has changed would be wiped of course!).
+
+There are two teleporters: one forward to the "after" room, the other backward to the initial room. Each targets a trigger_multiples which does nothing by itself and simply acts as s target. Its main characteritics consists in occupying the exact same place & volume relatively as the trigger_teleport which targets it.
+
+The explobox and light are there to give smalt bits of character to the room but are not part of the teleportation system, of course. Yet, as a nice touch, if any of the exploboxes is destoyed its counterpart is killtargeted, thus ensuring the illusion is maintained.
