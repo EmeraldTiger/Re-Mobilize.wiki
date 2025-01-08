@@ -5,6 +5,8 @@ If a trigger_teleport targets a brush entity instead of a point entity as usual,
 
 The intended use case is for teleporting the player from a starting room to a carbon copy destination room looking exactly the same,  without realizing.
 
+⚠ The usual humming sound of the teleporter is not automatically deactived (because it's not part of the teleportation process, strictly speaking). So you need to explicitly check the 'Silent' spawnflag.
+
 # Destination entity requirements
 For the illusion to be convincing, not only the starting and destination rooms must be identical, but the target entity must occupy the exact same space at the remote location (same place and dimensions as the trigger_teleport in the starting room).
 
