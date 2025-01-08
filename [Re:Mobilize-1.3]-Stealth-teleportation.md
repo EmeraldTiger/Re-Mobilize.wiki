@@ -16,6 +16,13 @@ The targeted entity should of course not be solid to avoid collision at destinat
 # Telefragging
 Telefragging still occurs for mere safety reasons, but if anything would be telefragged the illusion would vanish, so better make sure the destination area is clear.
 
+# About monsters and pickups
+Only the player is teleported, so beware of any non-static entity which might be in the player's field of vision at the moment they teleport: it would suddenly pop out of nowhere or inexplicably vanish and break the illusion.
+
+It is especially problematic with monsters, projectiles or particles whose moves can't be controlled. So better be sure no stealth teleportation might occur in a place where such things can be.
+
+Also pay attention at pickups: if the player grabs one in one of the rooms, it should show up anymore in the other one (see sample map below).
+
 # Sample setup
 
 ![image](https://github.com/user-attachments/assets/6fba8574-3aa3-4054-b8db-ee82c4c8c2a6)
