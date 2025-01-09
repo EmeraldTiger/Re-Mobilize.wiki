@@ -77,7 +77,7 @@ I copy/paste each letter forming the caption on my template caption picture whic
 
 ![image](https://user-images.githubusercontent.com/72394209/207579967-572df176-9b91-43b8-ac59-61a68bd393a0.png)
 
-For the screenshots at the top of this page I chose a size of 54x24 pixels, which corresponds to 3 rows of 7 chars. That is not many so my captions would better not be too verbose! You can of course opt for bigger captions, as long as they don't overlap on each other due to the distance between them. This distance is 70 units default, but you can change it by setting the worldspan's **distance ** property, to allow for wider captions with longer words.
+For the screenshots at the top of this page I chose a size of 56x24 pixels, which corresponds to 3 rows of 7 chars. That is not many so my captions would better not be too verbose! You can of course opt for bigger captions, as long as they don't overlap on each other due to the distance between them. This distance is 70 units default, but you can change it by setting the worldspan's **distance ** property, to allow for wider captions with longer words.
 
 ![image](https://user-images.githubusercontent.com/72394209/207582262-20c4555a-f61d-47dd-955d-8d6d93a40da0.png)
 
