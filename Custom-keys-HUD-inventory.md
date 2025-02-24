@@ -101,3 +101,6 @@ The 'Origin Mode' button is also a good way to get a visual feedback on where th
 
 ## Getting wilder
 Since a caption is a sprite, that is a picture, you are not forced to follow the guidelines above meant to get a "vanilla" look and feel. You may as well use any fancy font of your own, graphics, or even a 3D mdl file. Technically a HUD item is made of one model or sprite on top of another one. It allows for some freedom to make experiences...
+
+# Inventory empty
+From Re:Mobilize 1.3, a sprite reading 'Inventory empty' is displayed below the HUD title when there is currently no puzzle item in the player's inventory. This sprite can be replaced by a custom one set in worldspan's `mdl_body`.
