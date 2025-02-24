@@ -30,3 +30,19 @@ You can customize it and bind any key you like (e.g. `A`) by typing the followin
 # Advanced customization of the proximity detection sphere
 An actionable entity has to be touched by the player so that it can detect the pressing of the action key. But if the entity is exceptionally large, even if it's touched its mins coordinates might still be pretty far away from the player entity's origin: so far away that the game engine is lured into believing that the touching isn't occurring, and the action key isn't taken into account. It can happen with very tall doors.
 The default max distance at which the engine looks for touching entities is 260 units around the player's origin. The radius of this proximity detection sphere can be overriden by the integer value set in the worldspan's `actionable` value.
+
+# Player's facing direction
+The direction the player is facing matters for actionable entities.
+
+Here are the supported cases…
+
+## If the actionable entity is a trigger:
+
+* Case 1: The trigger is not oriented, then any player facing direction is ok.
+* Case 2: The trigger is oriented, then the player facing direction must be relevant. The required accuracy is higher than the usual accuracy for non actionable triggers: for them the accuracy is 0, which means the player can look up to 90° away from the ideal direction. Here the accuracy used is more precise: 0.6.
+
+## Else if the actionable entity is solid (button, door…):
+
+* Case 1: The play* er is standing on the thing. that is therefore a floor plate, then never mind the facing direction.
+* Case 2: The player has the entity under their crosshair. This case is useful with a wide door: the player may be right in front of it although its center of gravity is not in view (see case 3).
+* Case 3: The player is roughly facing the entity center of gravity's (x z) coordinates (accuracy: 0.6). This case is useful with a button: due to its relatively small size, the player may be right in front of its although their crosshair is missing it (see case 2).
