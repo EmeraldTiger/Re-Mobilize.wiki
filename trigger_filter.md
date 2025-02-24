@@ -1,6 +1,9 @@
 # Implementation fix
 The progs_dump 3.0 implementation was susceptible to give false positives and trigger its targets unduly in corner cases. It was fixed.
 
+# Force check the player
+Set the 'include' field to the hard-coded value 'player' to force the test against the player entity, no matter whether it's the activator or not.
+
 # New float modulo operator
 trigger_filter can now check a flag/float field against a modulus calculation. The cnt property is used to set up the modulus.
 
