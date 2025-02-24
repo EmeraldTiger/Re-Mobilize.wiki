@@ -4,8 +4,16 @@ The progs_dump 3.0 implementation was susceptible to give false positives and tr
 # Force check the player
 Set the 'include' field to the hard-coded value 'player' to force the test against the player entity, no matter whether it's the activator or not.
 
-# New float modulo operator
+# New operators
+
+## % modulo
 trigger_filter can now check a flag/float field against a modulus calculation. The cnt property is used to set up the modulus.
+
+## != not equal
+Valid for all types of fields
+
+## !& bitwise AND returns false
+Valid for floats and flags
 
 # New float properties checks
 trigger_filter can now check the following player fields to figure out their inventory of each ammo type and trigger refill or whatever if needed.
