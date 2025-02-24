@@ -1,10 +1,10 @@
-# Lip
+# lip & speed
 Mappers can now specify a speed and lip just like regular doors.
 
 # noise3
 If set to the special harcoded value "0", there is no stop sound and the door's move sound is neither interrupted halfway nor halfway back, and goes on playing all along.
 
-# State
+# state
 A new **state** property tracks the opening state of the door:
 
 0. Closed (default)
