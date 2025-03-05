@@ -6,3 +6,4 @@ This page lists the wishes/suggestions/ideas of all kinds expressed by members o
 * Lightpanel rays pushing instead of pulling. Imagined use case: monsters abseiling down from the ceiling along light "ropes" (submitted by Dooplon)
 * Weapons customization: being able to change the gun model, the damage, and to some extent the characteristics of the bullets. Like for shotguns you could change the spread and bullet amount. And maybe rockets same thing speed, damage, projectile model (submitted by docjr5)
 * If the idea above makes its way to the mod, why not also allowing the player's weapons to borrow monsters' fire modes? Launch fan of tracing bullets à la hell knight or homing rockets à la vore... (submitted by Inky)
+* Monsters could have a special 'Gib on death' spawnflag (submitted by gx_w9).
