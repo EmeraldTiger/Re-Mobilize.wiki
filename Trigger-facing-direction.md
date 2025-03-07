@@ -5,3 +5,9 @@ That may be too imprecise in many situations, so now you can set the `homing` pr
 * A value between 0 and 1 is what `homing` is intended for. The lower the value (closer to 0) the more permissive and imprecise the check; the higher the value (closer to 1) the more strict and precise the check. 0.5 is in-between (player looking up to 45° away from the specified direction).
 
 0.6 or 0.7 is usually a good compromise, but higher values like 0.8 or 0.85 can work just as well if it's for a button, for example.
+
+The `homing` property is applicable to:
+* trigger_multiple
+* trigger_once
+* trigger_secret
+* trigger_take_weapon
