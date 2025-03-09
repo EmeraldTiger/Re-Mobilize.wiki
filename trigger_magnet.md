@@ -27,3 +27,13 @@ The "killradius" option lets you specify a radius around this entity in which an
 Magnets can also be given targetnames and be turned on/off. The "start off" spawnflag disables magnets until they are enabled by a trigger.
 
 Attractors should be used with caution as they can softlock the player if they have no way to escape. Visible, activated lighthook panels are good for escaping attractors as hooking completely overrides the magnet's pull. Alternatively, you can remove the mathematical singularity by adding a constant ''dampening'' value via the 'wait' key, and set it high enough so that the player can reasonably escape the pull with just standard walking speed. Or just kill them once they reach the center with "killradius".
+
+# Spawnflags
+## Start Off
+The magnet must be switched on.
+## Linear
+Don't square the force; force is applied at a constant rate.
+## No monsters
+Don't affect monsters.
+## No items
+Don't affect pickups.
