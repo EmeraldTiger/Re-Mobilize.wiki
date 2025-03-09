@@ -9,5 +9,6 @@ That may be too imprecise in many situations, so now you can set the `homing` pr
 The `homing` property is applicable to:
 * trigger_multiple
 * trigger_once
+* trigger_push
 * trigger_secret
 * trigger_take_weapon
