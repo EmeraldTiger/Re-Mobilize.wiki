@@ -7,20 +7,25 @@ If the brush is oriented (i.e. has its angles property set, materialized in Tren
 
 ## angles
 Wind direction (x y 0).
+
 Defaults to '0 0 0' (no wind, particle falling vertically).
 
 ## color
 Quake palette color index for the particles, in the [0-255] range.
+
 Defaults to 13 (white-ish).
 
 ## count
 Fall density (number of flakes spawning each time the entity's think function is called).
+
 Defaults to 50.
 
 ## delay
 Fall pacing (how many seconds between each call to the entity's think function).
+
 Defauts to 0.05.
 
 ## speed
 Vertical fall speed. The higher the closer to rain fall. Negative speed make the particles falls upward.
+
 Defaults to 2.
