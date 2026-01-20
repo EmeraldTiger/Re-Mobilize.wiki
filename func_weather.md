@@ -4,6 +4,7 @@ By adjusting the particle count, color and speed, you can decently mimic snow, r
 
 If the brush is oriented (i.e. has its angles property set, materialized in TrenchBroom by the white triangle inside the brush) it indicates in which direction the particles are pushed by the wind. Only the x y angles coordinates are taken into account for the wind. angles_z is ignored.
 
+The snow can be switched on/off by means of a target_setstate targetting it.
 
 ## angles
 Wind direction (x y 0).
