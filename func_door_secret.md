@@ -13,3 +13,6 @@ A new **state** property tracks the opening state of the door:
 3. Half way back (when the door has returned half way during its closing sequence)
 
 This allows to trigger events when the secret door is in a certain state thanks to trigger_filter.
+
+# frame
+If the door has an + texture on it (e.g. +0something like buttons), it switches to its altenate frame until the door has returned to initial state and can be opened again. The + texture then switches back to its initial frame (until it's wait -1, in which case the alternate frame stays forever).
