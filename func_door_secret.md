@@ -19,7 +19,7 @@ If the door has an + texture on it (e.g. +0something like buttons), it switches 
 
 # New spawnflags
 ## Staged targets
-This spawnflag changes how func_door handles its `target` to `target4` properties.
+This spawnflag changes how func_door_secret handles its `target` to `target4` properties.
 
 Normal case: all the targets are fired when the door starts opening.
 
