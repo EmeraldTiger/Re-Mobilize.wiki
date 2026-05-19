@@ -16,3 +16,15 @@ This allows to trigger events when the secret door is in a certain state thanks 
 
 # frame
 If the door has an + texture on it (e.g. +0something like buttons), it switches to its altenate frame until the door has returned to initial state and can be opened again. The + texture then switches back to its initial frame (until it's wait -1, in which case the alternate frame stays forever).
+
+# New spawnflags
+## Staged targets
+This spawnflag changes how func_door handles its `target` to `target4` properties.
+
+Normal case: all the targets are fired when the door starts opening.
+
+If the 'Staged targets' spawnflag is checked:
+* `target` is fired when the door starts opening.
+* `target2` is fired when the door has finished opening.
+* `target3` is fired when the door starts closing.
+* `target4` is fired when the door has finished closing.
